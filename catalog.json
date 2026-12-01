@@ -1037,7 +1037,7 @@
       "date": "2026-11-30",
       "duration_s": 270.0,
       "status": "ready",
-      "base": "https://lorneh12.github.io/later/",
+      "base": "https://lorneh12.github.io/later-film/",
       "files": {
         "video": "output/later.mp4",
         "thumbnail": "output/thumbnail.jpg",
