@@ -1028,6 +1028,35 @@
       "sources": [],
       "repo": "LorneH12/neon-gn-ep02",
       "posted": {}
+    },
+    {
+      "slug": "later",
+      "title": "Later (short film)",
+      "hook": "In my town, every time you say later, someone you love gets an hour older.",
+      "category": "Fiction series",
+      "date": "2026-11-30",
+      "duration_s": 270.0,
+      "status": "ready",
+      "base": "https://lorneh12.github.io/later/",
+      "files": {
+        "video": "output/later.mp4",
+        "thumbnail": "output/thumbnail.jpg",
+        "grid": "output/thumbnail-grid-3x4.jpg",
+        "caption": "output/caption.txt",
+        "srt": "output/captions.srt"
+      },
+      "caption": "In my town, every time you say later, someone you love gets an hour older. ⏳\n\nThis is Nico. He said it twelve times before lunch was over. His Nana Rosa knew what every one of them cost her, and she kept asking anyway.\n\nWatch to the end. Then go find someone you've been saying later to.\n\nIf this one does well, Nico's town gets a new rule. And it's worse. So whatever you do, don't share this.\n\nOriginal animated short, made in code, with synthetic voices.",
+      "hashtags": [
+        "shortfilm",
+        "animation",
+        "grandma",
+        "family",
+        "storytime"
+      ],
+      "alt_text": "Animated short film. Flat cartoon characters in a colourful 3D town: a boy in a red hoodie, his grandmother in a blue apron, and a small tan dog. An oven timer counts each time he says later while her hair turns white. They bake bread together at sunset, and the film ends on the words Don't say later.",
+      "sources": [],
+      "repo": "LorneH12/later-film",
+      "posted": {}
     }
   ]
 }
