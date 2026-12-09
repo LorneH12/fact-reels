@@ -1057,6 +1057,79 @@
       "sources": [],
       "repo": "LorneH12/later-film",
       "posted": {}
+    },
+    {
+      "slug": "haboob",
+      "title": "Haboob: a monsoon night over Tempe",
+      "hook": "A wall of dust thousands of feet high rolls into Tempe at dusk. Then the storm behind it breaks open.",
+      "category": "Earth",
+      "date": "2026-12-08",
+      "duration_s": 100.0,
+      "status": "ready",
+      "base": "https://lorneh12.github.io/haboob-film/",
+      "files": {
+        "video": "video/haboob-narrated.mp4",
+        "thumbnail": "output/thumbnail.jpg",
+        "grid": "output/thumbnail-grid-3x4.jpg",
+        "caption": "output/caption.txt",
+        "srt": "output/captions.srt",
+        "figure": "index.html"
+      },
+      "caption": "A wall of dust thousands of feet high rolls into Tempe at dusk. Then the storm behind it breaks open.\n\n100 seconds over real Tempe streets: where the dust comes from, why it's dangerous, and what happens when lightning hits a power line. The recloser trips, tries again twice, locks out, and the crews bring every light back before 2 AM.\n\nTap the locked-out feeder in the interactive version to see inside the recloser.\n\nFictional grid and storm. Map data © OpenStreetMap contributors. Made in code, narrated with a synthetic voice.",
+      "hashtags": [
+        "haboob",
+        "monsoon",
+        "arizona",
+        "tempe",
+        "duststorm"
+      ],
+      "alt_text": "Animated 3D film over the real street grid of Tempe, Arizona at night. An orange wall of dust rolls across the city lights, a storm follows with lightning, feeders on a fictional power grid lock out, the customers-out counter climbs, and crews restore every light before 2 AM. Narrated, with captions.",
+      "sources": [
+        "https://www.noaa.gov/stories/haboobs-phenomena-with-unusual-name-is-no-joke",
+        "https://www.weather.gov/media/psr/Dust/2012/Iniguez_Dust_Storms_in_Arizona.pdf",
+        "https://www.cdc.gov/valley-fever/prevention/"
+      ],
+      "repo": "LorneH12/haboob-film",
+      "posted": {},
+      "aspect": "16 / 9",
+      "size": "1280 × 720",
+      "figure_label": "Interactive film",
+      "figure_note": "The live version: pick the sound, drag to look around, tap a locked-out feeder to see inside the recloser, or spread it across a wall of phones."
+    },
+    {
+      "slug": "recloser-cutaway",
+      "title": "Inside a recloser: trip, try again, lock out",
+      "hook": "What does a recloser actually do when lightning hits the line?",
+      "category": "Science",
+      "date": "2026-12-08",
+      "duration_s": 37.1,
+      "status": "ready",
+      "base": "https://lorneh12.github.io/haboob-film/",
+      "files": {
+        "video": "output/recloser.mp4",
+        "thumbnail": "output/recloser-thumbnail.jpg",
+        "caption": "output/recloser-caption.txt",
+        "figure": "recloser/index.html?seq=permanent"
+      },
+      "caption": "What does a recloser actually do when lightning hits the line?\n\nIt opens in a few hundredths of a second, waits, and tries again. If the fault was a branch or a bird and it's gone, the power stays on. If it's still there, it tries again, and then locks out until a crew finds it.\n\nA generic three-phase vacuum recloser, cut open, in slow motion. Illustrative values, made in code.",
+      "hashtags": [
+        "engineering",
+        "electricity",
+        "powergrid",
+        "howitworks",
+        "3d"
+      ],
+      "alt_text": "A 3D cutaway of a generic three-phase pole-top recloser in a pale studio, with a control console. One pole is cut open to show the vacuum interrupter contacts parting in slow motion as fault current is cleared, the recloser tries again and finally locks out; panels show the current trace, contact gap and the sequence.",
+      "sources": [
+        "https://library.e.abb.com/public/eb88819327907076c1257b1300574025/ABB%20OVR%20Reclosers%20Brochure%20Rev%20D.pdf",
+        "https://assets.new.siemens.com/siemens/assets/api/uuid:6a98c48e-6696-40a9-a08a-7b283b18a17d/ansi-mv-cmr-three-phase-flyer-en.pdf"
+      ],
+      "repo": "LorneH12/haboob-film",
+      "posted": {},
+      "aspect": "16 / 9",
+      "size": "1920 × 1080",
+      "figure_label": "Take it apart",
+      "figure_note": "The live cutaway: switch between a temporary and a permanent fault, cut a pole open, x-ray the actuators, scrub the sequence."
     }
   ]
 }
