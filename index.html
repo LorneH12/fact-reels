@@ -229,7 +229,7 @@ function renderBillboard(list) {
       </div>
     </div>
     <div class="bb-media">
-      <video src="${esc(url(r, 'video'))}" poster="${esc(url(r, 'thumbnail'))}" muted loop playsinline preload="metadata" aria-label="Preview of ${esc(r.title)}"></video>
+      <video src="${esc(url(r, 'video'))}" poster="${esc(url(r, 'thumbnail'))}" muted loop playsinline preload="metadata" aria-label="Preview of ${esc(r.title)}"${r.aspect ? ` style="aspect-ratio:${esc(r.aspect)};height:auto;width:min(100%, 620px)"` : ''}></video>
     </div>`;
   const v = el.querySelector('video');
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) v.play().catch(() => {});
