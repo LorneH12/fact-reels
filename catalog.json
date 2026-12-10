@@ -1099,7 +1099,7 @@
     {
       "slug": "haboob-photoreal",
       "title": "Haboob, photoreal: a monsoon night over Tempe",
-      "hook": "The same monsoon night over Tempe, made to look like real drone footage.",
+      "hook": "The same monsoon night over Tempe, made to look like real drone footage, with an on-screen guide.",
       "category": "Earth",
       "date": "2026-12-10",
       "duration_s": 100.0,
@@ -1108,10 +1108,9 @@
       "files": {
         "video": "video/haboob-photoreal.mp4",
         "thumbnail": "output/photoreal-thumbnail.jpg",
-        "caption": "output/photoreal-caption.txt",
-        "srt": "output/captions.srt"
+        "caption": "output/photoreal-caption.txt"
       },
-      "caption": "The same monsoon night over Tempe, made to look like real drone footage.\n\nDusk, the dust wall, the storm breaking, whole neighbourhoods going dark, and the lights coming back street by street before 2 AM.\n\nNot real footage: the code-made Haboob film, restyled frame by frame with an AI video model (FLUX). Fictional grid and storm. Map data © OpenStreetMap contributors. Narrated with a synthetic voice.",
+      "caption": "The same monsoon night over Tempe, made to look like real drone footage, with an on-screen guide.\n\nLabels name the streets and landmarks, cards explain each change of view, and a circle marks each power line just before the lightning hits it, then turns red, amber or green as crews bring the power back before 2 AM.\n\nNot real footage: the code-made Haboob film, restyled frame by frame with an AI video model (FLUX). Fictional grid and storm. Map data © OpenStreetMap contributors. Narrated with a synthetic voice.",
       "hashtags": [
         "haboob",
         "monsoon",
@@ -1119,7 +1118,7 @@
         "tempe",
         "duststorm"
       ],
-      "alt_text": "Photoreal-looking aerial film at night over the Phoenix metro area. An orange haboob dust wall rolls across the lit city at dusk, a thunderstorm with lightning follows, neighbourhoods go dark, and the streetlights come back on grid by grid under a starry sky. AI-restyled from a code-rendered film; not real footage. Narrated.",
+      "alt_text": "Photoreal-looking aerial film at night over the Phoenix metro area, with on-screen labels for streets and landmarks. An orange haboob dust wall rolls across the lit city at dusk, a thunderstorm follows, and a circle outlines each power line just before lightning hits it, turning red, amber and green as crews restore power. Narration captions are shown on screen. AI-restyled from a code-rendered film; not real footage.",
       "sources": [
         "https://www.noaa.gov/stories/haboobs-phenomena-with-unusual-name-is-no-joke",
         "https://www.weather.gov/media/psr/Dust/2012/Iniguez_Dust_Storms_in_Arizona.pdf",
