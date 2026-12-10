@@ -1097,6 +1097,40 @@
       "figure_note": "The live version: pick the sound, drag to look around, tap a locked-out feeder to see inside the recloser, or spread it across a wall of phones."
     },
     {
+      "slug": "haboob-photoreal",
+      "title": "Haboob, photoreal: a monsoon night over Tempe",
+      "hook": "The same monsoon night over Tempe, made to look like real drone footage.",
+      "category": "Earth",
+      "date": "2026-12-10",
+      "duration_s": 100.0,
+      "status": "ready",
+      "base": "https://lorneh12.github.io/haboob-film/",
+      "files": {
+        "video": "video/haboob-photoreal.mp4",
+        "thumbnail": "output/photoreal-thumbnail.jpg",
+        "caption": "output/photoreal-caption.txt",
+        "srt": "output/captions.srt"
+      },
+      "caption": "The same monsoon night over Tempe, made to look like real drone footage.\n\nDusk, the dust wall, the storm breaking, whole neighbourhoods going dark, and the lights coming back street by street before 2 AM.\n\nNot real footage: the code-made Haboob film, restyled frame by frame with an AI video model (FLUX). Fictional grid and storm. Map data © OpenStreetMap contributors. Narrated with a synthetic voice.",
+      "hashtags": [
+        "haboob",
+        "monsoon",
+        "arizona",
+        "tempe",
+        "duststorm"
+      ],
+      "alt_text": "Photoreal-looking aerial film at night over the Phoenix metro area. An orange haboob dust wall rolls across the lit city at dusk, a thunderstorm with lightning follows, neighbourhoods go dark, and the streetlights come back on grid by grid under a starry sky. AI-restyled from a code-rendered film; not real footage. Narrated.",
+      "sources": [
+        "https://www.noaa.gov/stories/haboobs-phenomena-with-unusual-name-is-no-joke",
+        "https://www.weather.gov/media/psr/Dust/2012/Iniguez_Dust_Storms_in_Arizona.pdf",
+        "https://www.cdc.gov/valley-fever/prevention/"
+      ],
+      "repo": "LorneH12/haboob-film",
+      "posted": {},
+      "aspect": "16 / 9",
+      "size": "1280 × 720"
+    },
+    {
       "slug": "recloser-cutaway",
       "title": "Inside a recloser: trip, try again, lock out",
       "hook": "What does a recloser actually do when lightning hits the line?",
