@@ -1,1237 +1,1272 @@
 {
-  "site_title": "Fact Reels",
-  "owner": "LorneH12",
-  "hub_repo": "LorneH12/fact-reels",
-  "hub_url": "https://lorneh12.github.io/fact-reels/",
-  "reels": [
+ "site_title": "Fact Reels",
+ "owner": "LorneH12",
+ "hub_repo": "LorneH12/fact-reels",
+ "hub_url": "https://lorneh12.github.io/fact-reels/",
+ "reels": [
+  {
+   "slug": "pocket-tempe",
+   "title": "Pocket Tempe: Mill Avenue in miniature",
+   "hook": "Downtown Tempe, shrunk to a 300-metre square you can spin.",
+   "category": "Places",
+   "date": "2026-12-12",
+   "duration_s": 15.0,
+   "status": "ready",
+   "base": "https://lorneh12.github.io/pocket-tempe/",
+   "files": {
+    "video": "video/tempe-seasons.mp4",
+    "thumbnail": "video/tempe-thumb.jpg",
+    "caption": "video/tempe-caption.txt",
+    "figure": "index.html"
+   },
+   "caption": "Downtown Tempe, shrunk to a 300-metre square.\n\nMill Avenue from 5th to 7th Street, hand-drawn in code: the upside-down pyramid of City Hall, the old First Congregational Church and the Moeur House. Flip through cool season, the summer heat, a monsoon storm, the Festival of the Arts and a haboob rolling in.\n\nMap data from OpenStreetMap. Built with Pocket City. Open the live diorama and drag to turn it.",
+   "hashtags": [
+    "tempe",
+    "arizona",
+    "millavenue",
+    "isometric",
+    "miniature"
+   ],
+   "alt_text": "An isometric, hand-drawn miniature of downtown Tempe, Arizona: low beige buildings, Mill Avenue with a streetcar line, the inverted bronze pyramid of Tempe City Hall among shade trees, a white church with a steeple and a brick house with a porch, shown in sun, rain, a street festival and a dust storm.",
+   "sources": [
+    "https://www.openstreetmap.org/copyright",
+    "https://en.wikipedia.org/wiki/Tempe_Municipal_Building"
+   ],
+   "repo": "LorneH12/pocket-tempe",
+   "posted": {},
+   "aspect": "16 / 9",
+   "size": "1280 × 720",
+   "figure_label": "Open the diorama",
+   "figure_note": "The live diorama: drag to turn, scroll to zoom, pick a season or a special scene."
+  },
+  {
+   "slug": "equipment-yard",
+   "title": "Equipment Yard: the green boxes, inside out",
+   "hook": "What's actually inside the green boxes on your street?",
+   "category": "Science",
+   "date": "2026-12-11",
+   "duration_s": 72.0,
+   "status": "ready",
+   "base": "https://lorneh12.github.io/equipment-yard/",
+   "files": {
+    "video": "video/yard-tour.mp4",
+    "thumbnail": "video/yard-tour-thumb.jpg",
+    "caption": "video/yard-tour-caption.txt",
+    "figure": "yard.html"
+   },
+   "caption": "What's actually inside the green boxes on your street?\n\nA one-minute tour of a 3D equipment yard: pad-mounted switchgear, a three-phase and a single-phase transformer, and a secondary pedestal. Open the doors, x-ray the tank, explode every part, trace the power from the feeder to the houses, and switch to night to see who has power.\n\nGeneric equipment with illustrative values, built in code. Try it yourself on your phone: the link opens the live model.",
+   "hashtags": [
+    "engineering",
+    "electricity",
+    "powergrid",
+    "howitworks",
+    "3d"
+   ],
+   "alt_text": "A guided tour of a 3D model of an underground power yard in the desert: four green boxes (switchgear, a three-phase and a single-phase pad-mount transformer, and a pedestal) linked by orange and yellow cables to a shop and three houses. Each box opens, turns to glass and explodes into labelled parts; the scene turns to night and the windows go dark when the feeder breaker opens.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pad-mounted_transformer",
+    "https://en.wikipedia.org/wiki/Distribution_transformer"
+   ],
+   "repo": "LorneH12/equipment-yard",
+   "posted": {},
+   "aspect": "16 / 9",
+   "size": "1280 × 720",
+   "figure_label": "Open the yard",
+   "figure_note": "The live 3D yard: tap a box to open it, x-ray it, explode it, drag it around, trace the power, or press Tour. On a VR headset, press Enter VR to stand in the yard."
+  },
+  {
+   "slug": "google-ai-test",
+   "title": "Google's AI video tools, tested on a haboob",
+   "hook": "Can Google's new AI tools film a dust storm hitting a transformer?",
+   "category": "Tech",
+   "date": "2026-12-11",
+   "duration_s": 14.1,
+   "status": "ready",
+   "base": "https://lorneh12.github.io/google-ai-test/",
+   "files": {
+    "video": "test-cut-haboob-14s.mp4",
+    "thumbnail": "thumb.jpg",
+    "caption": "caption.txt",
+    "figure": "index.html"
+   },
+   "caption": "We gave Google's new AI video tools one job: a haboob rolling over a green pad-mount transformer in the desert.\n\nOmni (Flow) nailed it at 720p with sound in 6 seconds. Nano Banana 3 made a sharp 2K still for free. Veo 3.1 Lite drew the wrong equipment. Flow Music wrote the score.\n\nFree tier, one evening. Full results in the gallery.",
+   "hashtags": [
+    "ai",
+    "googleflow",
+    "veo",
+    "aivideo",
+    "haboob"
+   ],
+   "alt_text": "A 14-second AI-generated clip: a wall of orange dust rolls across the desert toward a green pad-mounted transformer box, with wind and music.",
+   "sources": [
+    "https://labs.google/flow/about"
+   ],
+   "repo": "LorneH12/google-ai-test",
+   "posted": {},
+   "aspect": "16 / 9",
+   "size": "1280 × 720",
+   "figure_label": "See every test",
+   "figure_note": "All six tests side by side: the still, three video models and the music, with scores and notes."
+  },
+  {
+   "slug": "why-the-sky-is-blue",
+   "title": "Why is the sky blue?",
+   "hook": "On the Moon, the sky is black. Even at noon.",
+   "category": "Science",
+   "date": "2026-11-25",
+   "duration_s": 45.0,
+   "status": "ready",
+   "base": "reels/why-the-sky-is-blue/",
+   "files": {
+    "video": "output/why-the-sky-is-blue.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "On the Moon, the sky is black. Even at noon. 🌑\n\nEarth's air is the difference. Sunlight holds every color, and air molecules scatter short wavelengths most. Violet (400 nm) scatters about ten times more than deep red (700 nm).\n\nSo why isn't the sky violet? Sunlight has less of it, and our eyes are less sensitive to it.\n\nDid you expect violet to win? 👇\n\nSources: NASA; Royal Museums Greenwich; Physics FAQ.",
+   "hashtags": [
+    "sky",
+    "science",
+    "physics",
+    "sciencefacts",
+    "didyouknow"
+   ],
+   "alt_text": "A cut-paper animation. A blue sky is torn open to show an astronaut under a black Moon sky. A sunbeam fans into colored strips, paper molecules scatter them, ten violet cards outnumber one red card, and paper layers turn the sky to sunset.",
+   "sources": [
     {
-      "slug": "equipment-yard",
-      "title": "Equipment Yard: the green boxes, inside out",
-      "hook": "What's actually inside the green boxes on your street?",
-      "category": "Science",
-      "date": "2026-12-11",
-      "duration_s": 72.0,
-      "status": "ready",
-      "base": "https://lorneh12.github.io/equipment-yard/",
-      "files": {
-        "video": "video/yard-tour.mp4",
-        "thumbnail": "video/yard-tour-thumb.jpg",
-        "caption": "video/yard-tour-caption.txt",
-        "figure": "yard.html"
-      },
-      "caption": "What's actually inside the green boxes on your street?\n\nA one-minute tour of a 3D equipment yard: pad-mounted switchgear, a three-phase and a single-phase transformer, and a secondary pedestal. Open the doors, x-ray the tank, explode every part, trace the power from the feeder to the houses, and switch to night to see who has power.\n\nGeneric equipment with illustrative values, built in code. Try it yourself on your phone: the link opens the live model.",
-      "hashtags": [
-        "engineering",
-        "electricity",
-        "powergrid",
-        "howitworks",
-        "3d"
-      ],
-      "alt_text": "A guided tour of a 3D model of an underground power yard in the desert: four green boxes (switchgear, a three-phase and a single-phase pad-mount transformer, and a pedestal) linked by orange and yellow cables to a shop and three houses. Each box opens, turns to glass and explodes into labelled parts; the scene turns to night and the windows go dark when the feeder breaker opens.",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Pad-mounted_transformer",
-        "https://en.wikipedia.org/wiki/Distribution_transformer"
-      ],
-      "repo": "LorneH12/equipment-yard",
-      "posted": {},
-      "aspect": "16 / 9",
-      "size": "1280 × 720",
-      "figure_label": "Open the yard",
-      "figure_note": "The live 3D yard: tap a box to open it, x-ray it, explode it, drag it around, trace the power, or press Tour."
+     "name": "NASA Space Place: Why is the sky blue?",
+     "url": "https://spaceplace.nasa.gov/blue-sky/en/"
     },
     {
-      "slug": "google-ai-test",
-      "title": "Google's AI video tools, tested on a haboob",
-      "hook": "Can Google's new AI tools film a dust storm hitting a transformer?",
-      "category": "Tech",
-      "date": "2026-12-11",
-      "duration_s": 14.1,
-      "status": "ready",
-      "base": "https://lorneh12.github.io/google-ai-test/",
-      "files": {
-        "video": "test-cut-haboob-14s.mp4",
-        "thumbnail": "thumb.jpg",
-        "caption": "caption.txt",
-        "figure": "index.html"
-      },
-      "caption": "We gave Google's new AI video tools one job: a haboob rolling over a green pad-mount transformer in the desert.\n\nOmni (Flow) nailed it at 720p with sound in 6 seconds. Nano Banana 3 made a sharp 2K still for free. Veo 3.1 Lite drew the wrong equipment. Flow Music wrote the score.\n\nFree tier, one evening. Full results in the gallery.",
-      "hashtags": [
-        "ai",
-        "googleflow",
-        "veo",
-        "aivideo",
-        "haboob"
-      ],
-      "alt_text": "A 14-second AI-generated clip: a wall of orange dust rolls across the desert toward a green pad-mounted transformer box, with wind and music.",
-      "sources": [
-        "https://labs.google/flow/about"
-      ],
-      "repo": "LorneH12/google-ai-test",
-      "posted": {},
-      "aspect": "16 / 9",
-      "size": "1280 × 720",
-      "figure_label": "See every test",
-      "figure_note": "All six tests side by side: the still, three video models and the music, with scores and notes."
+     "name": "NASA: Moon facts",
+     "url": "https://science.nasa.gov/moon/facts/"
     },
     {
-      "slug": "why-the-sky-is-blue",
-      "title": "Why is the sky blue?",
-      "hook": "On the Moon, the sky is black. Even at noon.",
-      "category": "Science",
-      "date": "2026-11-25",
-      "duration_s": 45.0,
-      "status": "ready",
-      "base": "reels/why-the-sky-is-blue/",
-      "files": {
-        "video": "output/why-the-sky-is-blue.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "On the Moon, the sky is black. Even at noon. 🌑\n\nEarth's air is the difference. Sunlight holds every color, and air molecules scatter short wavelengths most. Violet (400 nm) scatters about ten times more than deep red (700 nm).\n\nSo why isn't the sky violet? Sunlight has less of it, and our eyes are less sensitive to it.\n\nDid you expect violet to win? 👇\n\nSources: NASA; Royal Museums Greenwich; Physics FAQ.",
-      "hashtags": [
-        "sky",
-        "science",
-        "physics",
-        "sciencefacts",
-        "didyouknow"
-      ],
-      "alt_text": "A cut-paper animation. A blue sky is torn open to show an astronaut under a black Moon sky. A sunbeam fans into colored strips, paper molecules scatter them, ten violet cards outnumber one red card, and paper layers turn the sky to sunset.",
-      "sources": [
-        {
-          "name": "NASA Space Place: Why is the sky blue?",
-          "url": "https://spaceplace.nasa.gov/blue-sky/en/"
-        },
-        {
-          "name": "NASA: Moon facts",
-          "url": "https://science.nasa.gov/moon/facts/"
-        },
-        {
-          "name": "Royal Museums Greenwich: Why is the sky blue?",
-          "url": "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue"
-        },
-        {
-          "name": "Physics FAQ: Why is the sky blue?",
-          "url": "https://math.ucr.edu/home/baez/physics/General/BlueSky/blue_sky.html"
-        }
-      ],
-      "repo": "LorneH12/why-the-sky-is-blue",
-      "posted": {}
+     "name": "Royal Museums Greenwich: Why is the sky blue?",
+     "url": "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue"
     },
     {
-      "slug": "why-neon-glows",
-      "title": "Why neon glows",
-      "hook": "Most neon colors contain no neon at all.",
-      "category": "Science",
-      "date": "2026-11-24",
-      "duration_s": 45.0,
-      "status": "ready",
-      "base": "reels/why-neon-glows/",
-      "files": {
-        "video": "output/why-neon-glows.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "Most neon colors contain no neon at all. 💡\n\nNeon gas glows reddish-orange. Electricity pushes electrons through the gas, they hit atoms, and the atoms give the energy back as light.\n\nBlue comes from argon with a little mercury, often with a coating too. Many other colors come from powder inside the glass that turns ultraviolet into visible light.\n\nWhich sign color would you pick? 👇\n\nSources: Edison Tech Center; Wikipedia (Neon sign, Neon).",
-      "hashtags": [
-        "neon",
-        "science",
-        "physics",
-        "sciencefacts",
-        "didyouknow"
-      ],
-      "alt_text": "An animated neon sign lights up red on a rainy brick wall, then the view goes inside the tube where dots representing electrons and a ring-shaped atom glow. Blue, pink, green and white signs light up in turn, before the neon-free ones switch off.",
-      "sources": [
-        {
-          "name": "Edison Tech Center: Neon lamps",
-          "url": "https://edisontechcenter.org/NeonLamps.html"
-        },
-        {
-          "name": "Wikipedia: Neon sign",
-          "url": "https://en.wikipedia.org/wiki/Neon_sign"
-        },
-        {
-          "name": "Wikipedia: Neon",
-          "url": "https://en.wikipedia.org/wiki/Neon"
-        }
-      ],
-      "repo": "LorneH12/why-neon-glows",
-      "posted": {}
-    },
-    {
-      "slug": "why-mercury-is-hard",
-      "title": "Why is Mercury so hard to reach?",
-      "hook": "This spacecraft took eight years to reach Mercury.",
-      "category": "Space",
-      "date": "2026-11-25",
-      "duration_s": 39.0,
-      "status": "ready",
-      "base": "reels/why-mercury-is-hard/",
-      "files": {
-        "video": "output/why-mercury-is-hard.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "Eight years to reach Mercury. 🛰️\n\nThe Sun's gravity keeps pulling a spacecraft faster, and go too fast and you can't stop. So BepiColombo swung past Earth once, Venus twice and Mercury six times before entering orbit on November 21, 2026.\n\nA software glitch ended its engine burn early, leaving a 75-hour orbit instead of 58. ESA says no extra burns are needed. The two orbiters are due to separate December 9–10.\n\nWould you have waited eight years? 👇\n\nSources: ESA; WRAL (NASA Ambassador Tony Rice).",
-      "hashtags": [
-        "space",
-        "mercury",
-        "bepicolombo",
-        "sciencefacts",
-        "didyouknow"
-      ],
-      "alt_text": "Cut-paper animation. A spacecraft with blue solar panels falls toward a huge yellow Sun, flies past Mercury, then swings by Earth, Venus and Mercury before circling Mercury and splitting into two orbiters.",
-      "sources": [
-        {
-          "name": "ESA: BepiColombo's arrival at Mercury",
-          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
-        },
-        {
-          "name": "WRAL: BepiColombo orbits Mercury",
-          "url": "https://www.wral.com/weather/bepicolombo-nov-2026/"
-        }
-      ],
-      "repo": "LorneH12/why-mercury-is-hard",
-      "posted": {}
-    },
-    {
-      "slug": "one-rock-245-animals",
-      "title": "245 animals in one rock",
-      "hook": "245 animals lived in this one rock.",
-      "category": "Ocean",
-      "date": "2026-11-25",
-      "duration_s": 37.8,
-      "status": "ready",
-      "base": "reels/one-rock-245-animals/",
-      "files": {
-        "video": "output/one-rock-245-animals.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "One deep-sea rock, 245 animals. 🪨\n\nScientists examined 244 fist-sized nodules from the Pacific seafloor, 4 to 6 km down, and found 4,139 animals. The average was 17 per rock. One held 245.\n\nThe rocks grow a few millimeters in a million years, and they're rich in metal.\n\nMine them or leave them? 👇\n\nSource: Scientific Reports (2026), via MARUM and ScienceDaily.",
-      "hashtags": [
-        "ocean",
-        "deepsea",
-        "marinebiology",
-        "sciencefacts",
-        "didyouknow"
-      ],
-      "alt_text": "Cut-paper animation of a dark seafloor rock covered in tiny colorful animals, compared with a fist, shown deep in the Pacific, then lifted by a yellow mining claw.",
-      "sources": [
-        {
-          "name": "ScienceDaily: animals living in deep-sea nodules",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261114202133.htm"
-        },
-        {
-          "name": "Scientific Reports paper (DOI)",
-          "url": "https://doi.org/10.1038/s41598-026-76737-w"
-        }
-      ],
-      "repo": "LorneH12/one-rock-245-animals",
-      "posted": {}
-    },
-    {
-      "slug": "how-el-nino-works",
-      "title": "How El Niño changes winter",
-      "hook": "Warm water in one place can bring rain far away.",
-      "category": "Earth",
-      "date": "2026-11-25",
-      "duration_s": 37.2,
-      "status": "ready",
-      "base": "reels/how-el-nino-works/",
-      "files": {
-        "video": "output/how-el-nino-works.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "Warm water in one place, rain far away. 🌧️\n\nIn El Niño, Pacific trade winds weaken and warm water moves back toward the Americas. The jet stream shifts south. The Gulf Coast and Southeast tend wetter, and the northern U.S. tends warmer and drier.\n\nForecasters put the chance of strong to very strong El Niño lasting through January–March 2027 at roughly 80% (November 19 update). That's odds, not a promise.\n\nWhat's winter doing where you are? 👇\n\nSources: NOAA; Drought.gov.",
-      "hashtags": [
-        "elnino",
-        "weather",
-        "climate",
-        "sciencefacts",
-        "didyouknow"
-      ],
-      "alt_text": "Cut-paper animation of the Pacific Ocean: wind arrows weaken, a patch of warm orange water slides east, the jet stream moves south across a schematic U.S. map, and dice land on sixes.",
-      "sources": [
-        {
-          "name": "NOAA Ocean Service: El Niño and La Niña",
-          "url": "https://oceanservice.noaa.gov/facts/ninonina.html"
-        },
-        {
-          "name": "Drought.gov, November 19, 2026",
-          "url": "https://www.drought.gov/news/strong-el-nino-tilts-odds-toward-wetter-winter-across-southeast-2026-11-19"
-        }
-      ],
-      "repo": "LorneH12/how-el-nino-works",
-      "posted": {}
-    },
-    {
-      "slug": "other-worlds-02-rain",
-      "title": "Same Question, Different World 2: Rain",
-      "hook": "There is a world where it may rain iron.",
-      "category": "Space",
-      "date": "2026-11-25",
-      "duration_s": 36.1,
-      "status": "ready",
-      "base": "reels/other-worlds-02-rain/",
-      "files": {
-        "video": "output/other-worlds-02-rain.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "There is a world where it may rain iron. ☄️\n\nOn Earth, rain is water. On Titan, at −179 °C, methane makes the rain, rivers and seas. On WASP-76b, winds carry iron vapor to the cooler night side, where astronomers suspect it condenses and falls.\n\nSame Question, Different World, part 2. Part 1: why our sky is blue and the Moon's is black.\n\nNext: sunsets. Which world should we visit? 👇\n\nSources: NASA; ESO.",
-      "hashtags": [
-        "space",
-        "exoplanet",
-        "titan",
-        "sciencefacts",
-        "didyouknow"
-      ],
-      "alt_text": "Cut-paper animation of rain on three worlds: gray iron drops under red clouds, blue water over a person with an umbrella, and pale methane drops over an orange landscape on Saturn's moon Titan.",
-      "sources": [
-        {
-          "name": "NASA: Titan",
-          "url": "https://science.nasa.gov/saturn/moons/titan/"
-        },
-        {
-          "name": "NASA: Titan facts",
-          "url": "https://science.nasa.gov/saturn/moons/titan/facts/"
-        },
-        {
-          "name": "ESO: planet where it rains iron (2020)",
-          "url": "https://www.eso.org/public/news/eso2005/"
-        }
-      ],
-      "repo": "LorneH12/other-worlds-02-rain",
-      "posted": {}
-    },
-    {
-      "slug": "is-water-wet",
-      "title": "Is water wet?",
-      "hook": "Is water wet? Science and the dictionary disagree.",
-      "category": "Science",
-      "date": "2026-11-25",
-      "duration_s": 44.4,
-      "status": "ready",
-      "base": "reels/is-water-wet/",
-      "files": {
-        "video": "output/is-water-wet.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "Is water wet? 💧\n\nIn science, wetting is what a liquid does to a surface. By that rule, water makes other things wet.\n\nDictionaries split. Dictionary.com says wet means moistened, covered or soaked. Wiktionary says it can mean made up of liquid, and by that rule water is wet.\n\nOur verdict: wet is what happens to the dry thing. Team Wet or Team Not Wet? 👇\n\nSources: USGS; Wikipedia (Wetting); Dictionary.com; Wiktionary.",
-      "hashtags": [
-        "iswaterwet",
-        "science",
-        "debate",
-        "sciencefacts",
-        "didyouknow"
-      ],
-      "alt_text": "Cut-paper animation. A frowning water drop asks if it is wet. Drops soak a towel, a drop spreads on one surface and beads on another, a dictionary opens, and a verdict reads: wet is what happens to the dry thing.",
-      "sources": [
-        {
-          "name": "USGS: Adhesion and cohesion of water",
-          "url": "https://www.usgs.gov/special-topics/water-science-school/science/adhesion-and-cohesion-water"
-        },
-        {
-          "name": "Wikipedia: Wetting",
-          "url": "https://en.wikipedia.org/wiki/Wetting"
-        },
-        {
-          "name": "Dictionary.com: wet",
-          "url": "https://www.dictionary.com/browse/wet"
-        },
-        {
-          "name": "Wiktionary: wet",
-          "url": "https://en.wiktionary.org/wiki/wet"
-        }
-      ],
-      "repo": "LorneH12/is-water-wet",
-      "posted": {}
-    },
-    {
-      "slug": "other-worlds-03-sunsets",
-      "title": "Same Question, Different World 3: Sunsets",
-      "hook": "On Mars, the sunset is blue.",
-      "category": "Space",
-      "date": "2026-11-25",
-      "duration_s": 34.6,
-      "status": "ready",
-      "base": "reels/other-worlds-03-sunsets/",
-      "files": {
-        "video": "output/other-worlds-03-sunsets.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "On Mars, the sunset is blue. 🔵\n\nEarth's air scatters blue away, so red gets through. Martian dust is fine enough to let blue through best and keep it near the Sun. Curiosity saw it in color on April 15, 2015.\n\nUranus here is a NASA simulation. The Moon's sky just stays black.\n\nSame Question, Different World, part 3. Next: snow. Which sunset would you watch? 👇\n\nSources: NASA; JPL; Royal Museums Greenwich.",
-      "hashtags": [
-        "space",
-        "mars",
-        "sunset",
-        "sciencefacts",
-        "didyouknow"
-      ],
-      "alt_text": "Cut-paper animation of sunsets: blue rings around a small Sun over red Martian ground with a rover, orange layers on Earth, blue layers for Uranus, and a black Moon sky with an astronaut.",
-      "sources": [
-        {
-          "name": "NASA: Sunset in Mars' Gale Crater",
-          "url": "https://science.nasa.gov/resource/sunset-at-mars-gale-crater-curiosity"
-        },
-        {
-          "name": "JPL: Curiosity views serene sundown",
-          "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-rover-views-serene-sundown-on-mars/"
-        },
-        {
-          "name": "NASA: simulated sunsets on other worlds",
-          "url": "https://www.nasa.gov/solar-system/nasa-scientist-simulates-sunsets-on-other-worlds/"
-        },
-        {
-          "name": "NASA Space Place: blue sky",
-          "url": "https://spaceplace.nasa.gov/blue-sky/en/"
-        },
-        {
-          "name": "Royal Museums Greenwich",
-          "url": "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue"
-        }
-      ],
-      "repo": "LorneH12/other-worlds-03-sunsets",
-      "posted": {}
-    },
-    {
-      "slug": "other-worlds-04-snow",
-      "title": "Same Question, Different World 4: Snow",
-      "hook": "On Mars, snowflakes may be cubes.",
-      "category": "Space",
-      "date": "2026-11-25",
-      "duration_s": 39.0,
-      "status": "ready",
-      "base": "reels/other-worlds-04-snow/",
-      "files": {
-        "video": "output/other-worlds-04-snow.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "On Mars, snowflakes may be cubes. 🧊\n\nEarth's have six sides because of how water molecules line up. Mars also has dry-ice snow, and its fourfold symmetry means scientists expect tiny cubes. As of 2022, nobody had pictured it falling.\n\nOn Enceladus, jets spray ice and most falls back like snow.\n\nSame Question, Different World, part 4. Next: how long is a day? 👇\n\nSources: NASA JPL; NASA; NOAA.",
-      "hashtags": [
-        "space",
-        "mars",
-        "snow",
-        "sciencefacts",
-        "didyouknow"
-      ],
-      "alt_text": "Cut-paper animation: a large ice cube falls on Mars, a six-armed snowflake falls on Earth, carbon dioxide molecules appear, and ice jets spray from Enceladus beside Saturn.",
-      "sources": [
-        {
-          "name": "NASA JPL: Winter wonderland on Mars (2022)",
-          "url": "https://www.jpl.nasa.gov/news/nasa-explores-a-winter-wonderland-on-mars/"
-        },
-        {
-          "name": "NASA: Enceladus",
-          "url": "https://science.nasa.gov/saturn/moons/enceladus/"
-        },
-        {
-          "name": "NOAA: How snowflakes form",
-          "url": "https://www.noaa.gov/stories/how-do-snowflakes-form-science-behind-snow"
-        }
-      ],
-      "repo": "LorneH12/other-worlds-04-snow",
-      "posted": {}
-    },
-    {
-      "slug": "hera-crash-site",
-      "title": "We hit an asteroid. Here's what it did.",
-      "hook": "We hit an asteroid. Now we've gone back to look.",
-      "category": "Space",
-      "date": "2026-11-25",
-      "duration_s": 41.8,
-      "status": "ready",
-      "base": "reels/hera-crash-site/",
-      "files": {
-        "video": "output/hera-crash-site.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "We hit an asteroid. Now we've gone back to look. ☄️\n\nOn September 26, 2022, NASA's DART hit Dimorphos on purpose and shortened its orbit by 33 minutes. Today ESA's Hera showed what happened: one face flattened into a stadium-sized crater, a wild tumble, and hundreds of boulders flying around the pair. The rest looks unchanged.\n\nESA calls these first images the beginning. Hera moves in to about 13 km in December.\n\nWhich result surprised you? 👇\n\nSource: ESA, November 25, 2026.",
-      "hashtags": [
-        "space",
-        "asteroid",
-        "hera",
-        "sciencefacts",
-        "didyouknow"
-      ],
-      "alt_text": "Cut-paper animation. A gray asteroid is struck by a small spacecraft, its orbit shrinks, the Hera spacecraft arrives, a flattened crater is circled beside a stadium, and boulders circle the tumbling rock.",
-      "sources": [
-        {
-          "name": "ESA: Hera reveals stadium-sized asteroid crater (Nov 25, 2026)",
-          "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact"
-        },
-        {
-          "name": "NASA: DART",
-          "url": "https://science.nasa.gov/mission/dart/"
-        }
-      ],
-      "repo": "LorneH12/hera-crash-site",
-      "posted": {}
-    },
-    {
-      "slug": "neon-shop-ep01",
-      "title": "The Neon Shop: Episode 1",
-      "hook": "Every dead sign on this street is a warning. Tonight, one is for me.",
-      "category": "Fiction series",
-      "date": "2026-11-25",
-      "duration_s": 48.1,
-      "status": "ready",
-      "base": "reels/neon-shop-ep01/",
-      "files": {
-        "video": "output/neon-shop-ep01.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "Every dead sign on this street is a warning. Tonight, one is for me. 🔴\n\nThe Neon Shop, episode 1. Mara fixes signs at night. Zip, a neon cat, complains. Then a sign with her missing mother's mark lights up, and it was never plugged in.\n\nFollow for episode 2.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nWho is waiting under the sign? 👇",
-      "hashtags": [
-        "animatedseries",
-        "mystery",
-        "neon",
-        "microdrama",
-        "shortfilm"
-      ],
-      "alt_text": "Animated night scene. A sign repairer in a long coat with a glowing green neon cat on her shoulder lights a sign spelling HELP and TOMORROW. Outside, a blue sign reads MARA and a tall man in a hat stands beneath it holding a ring of fuses.",
-      "sources": [],
-      "repo": "LorneH12/neon-shop-ep01",
-      "posted": {}
-    },
-    {
-      "slug": "neon-shop-ep03",
-      "title": "The Neon Shop: Episode 3",
-      "hook": "Number nine doesn't exist. So why is it open?",
-      "category": "Fiction series",
-      "date": "2026-11-25",
-      "duration_s": 47.3,
-      "status": "ready",
-      "base": "reels/neon-shop-ep03/",
-      "files": {
-        "video": "output/neon-shop-ep03.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "Number nine doesn't exist. So why is it open? 🚪\n\nThe Neon Shop, episode 3. Meet Mara, who is done waiting, and Zip, a neon cat sign who would rather not.\n\nFollow for episode 4.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nWould you have turned around? 👇",
-      "hashtags": [
-        "animatedseries",
-        "mystery",
-        "neon",
-        "microdrama",
-        "shortfilm"
-      ],
-      "alt_text": "Animated night scene. A woman in a long coat with a glowing green neon cat on her shoulder stands at a door marked 9 under an OPEN sign, enters a mirrored sign shop, finds glass reading DONT TURN, and sees a figure in the same coat.",
-      "sources": [],
-      "repo": "LorneH12/neon-shop-ep03",
-      "posted": {}
-    },
-    {
-      "slug": "neon-shop-ep05",
-      "title": "The Neon Shop: Episode 5",
-      "hook": "He put my best friend in his pocket.",
-      "category": "Fiction series",
-      "date": "2026-11-25",
-      "duration_s": 54.3,
-      "status": "ready",
-      "base": "reels/neon-shop-ep05/",
-      "files": {
-        "video": "output/neon-shop-ep05.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "He put my best friend in his pocket. 🐈\n\nThe Neon Shop, episode 5. Mara throws a stool at her landlord and chases him past a hundred dead signs.\n\nFollow for episode 6.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nWhose name is on the next fuse? 👇",
-      "hashtags": [
-        "animatedseries",
-        "mystery",
-        "neon",
-        "microdrama",
-        "shortfilm"
-      ],
-      "alt_text": "Animated scene in a dark sign shop. A woman throws a stool at a tall landlord and knocks off his hat, chases him down a corridor of signs that light up with names, relights her neon cat, and finds a glowing fuse tagged INES as a sign reading WAIT lights.",
-      "sources": [],
-      "repo": "LorneH12/neon-shop-ep05",
-      "posted": {}
-    },
-    {
-      "slug": "neon-shop-ep06",
-      "title": "The Neon Shop: Episode 6",
-      "hook": "My mother is on a key ring.",
-      "category": "Fiction series",
-      "date": "2026-11-25",
-      "duration_s": 57.3,
-      "status": "ready",
-      "base": "reels/neon-shop-ep06/",
-      "files": {
-        "video": "output/neon-shop-ep06.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "My mother is on a key ring. 🔑\n\nThe Neon Shop, episode 6. Nine years ago, Ines hung up her coat and lit one word. Mara has read it wrong ever since.\n\nFollow for episode 7.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nWould you take the trade? 👇",
-      "hashtags": [
-        "animatedseries",
-        "mystery",
-        "neon",
-        "microdrama",
-        "shortfilm"
-      ],
-      "alt_text": "Animated scene. A gloved hand holds a ring of fuses with a tag reading INES. In a warm flashback a mother hangs up her coat beside a sleeping girl, lights a sign reading WAIT, and walks out to a man in the rain. A red neon clock then shows eleven.",
-      "sources": [],
-      "repo": "LorneH12/neon-shop-ep06",
-      "posted": {}
-    },
-    {
-      "slug": "neon-shop-ep07",
-      "title": "The Neon Shop: Episode 7",
-      "hook": "Every sign on this street was once a person.",
-      "category": "Fiction series",
-      "date": "2026-11-25",
-      "duration_s": 54.3,
-      "status": "ready",
-      "base": "reels/neon-shop-ep07/",
-      "files": {
-        "video": "output/neon-shop-ep07.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "Every sign on this street was once a person. 💡\n\nThe Neon Shop, episode 7. Fifty minutes to midnight, and Mara still won't ask for help. Then she finds a board with no name.\n\nFollow for episode 8.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nWhy did she lock the door? 👇",
-      "hashtags": [
-        "animatedseries",
-        "mystery",
-        "neon",
-        "microdrama",
-        "shortfilm"
-      ],
-      "alt_text": "Animated scene. A woman with a neon cat walks a corridor of glowing signs reading ALMA, THEO, RUTH, OTIS and PETE, finds a blank board that begins to spell her name, and is locked in by her double, who holds a key.",
-      "sources": [],
-      "repo": "LorneH12/neon-shop-ep07",
-      "posted": {}
-    },
-    {
-      "slug": "neon-shop-ep09",
-      "title": "The Neon Shop: Episode 9",
-      "hook": "Now I'm the one sending messages.",
-      "category": "Fiction series",
-      "date": "2026-11-25",
-      "duration_s": 55.9,
-      "status": "ready",
-      "base": "reels/neon-shop-ep09/",
-      "files": {
-        "video": "output/neon-shop-ep09.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "Now I'm the one sending messages. ✍️\n\nThe Neon Shop, episode 9. Mara has never asked anyone for help. Now it's the only word she can send.\n\nFollow for episode 10.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nWhat would your one word be? 👇",
-      "hashtags": [
-        "animatedseries",
-        "mystery",
-        "neon",
-        "microdrama",
-        "shortfilm"
-      ],
-      "alt_text": "Animated scene. A woman alone in a dark shop bends glowing glass words HELP, NINE and DONT TURN while watching herself through a rippling wall. Then an amber word she did not write lights up: HERE.",
-      "sources": [],
-      "repo": "LorneH12/neon-shop-ep09",
-      "posted": {}
-    },
-    {
-      "slug": "neon-shop-ep10",
-      "title": "The Neon Shop: Episode 10",
-      "hook": "I could write any word, except that one.",
-      "category": "Fiction series",
-      "date": "2026-11-25",
-      "duration_s": 59.6,
-      "status": "ready",
-      "base": "reels/neon-shop-ep10/",
-      "files": {
-        "video": "output/neon-shop-ep10.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "I could write any word, except that one. 💡\n\nThe Neon Shop, episode 10. The season finale. One tube of glass, one letter, and a mother on the other side of the wall.\n\nFollow for season 2.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nDo you open number eleven? 👇",
-      "hashtags": [
-        "animatedseries",
-        "mystery",
-        "neon",
-        "microdrama",
-        "shortfilm"
-      ],
-      "alt_text": "Animated finale. Blue U and amber S light up together, a corridor of name signs glows, a ring of fuses bursts into colored lights, people step out, and a mother and daughter embrace. At dawn a pink door marked 11 appears.",
-      "sources": [],
-      "repo": "LorneH12/neon-shop-ep10",
-      "posted": {}
-    },
-    {
-      "slug": "neon-shop-ep02",
-      "title": "The Neon Shop: Episode 2",
-      "hook": "I asked a dead sign where it was. It answered.",
-      "category": "Fiction series",
-      "date": "2026-11-25",
-      "duration_s": 55.1,
-      "status": "ready",
-      "base": "reels/neon-shop-ep02/",
-      "files": {
-        "video": "output/neon-shop-ep02.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "I asked a dead sign where it was. It answered. 🔴\n\nThe Neon Shop, episode 2. There is no number nine on this street, and the landlord is a little too polite.\n\nFollow for episode 3.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nWould you knock? 👇",
-      "hashtags": [
-        "animatedseries",
-        "mystery",
-        "neon",
-        "microdrama",
-        "shortfilm"
-      ],
-      "alt_text": "Animated night scene. A woman with a neon cat on her shoulder sees a sign light up reading NINE. A tall landlord in a hat visits. Outside, she knocks on a painted-over door marked 9, every sign goes dark, and a teal sign lights up reading OPEN.",
-      "sources": [],
-      "repo": "LorneH12/neon-shop-ep02",
-      "posted": {}
-    },
-    {
-      "slug": "neon-shop-ep04",
-      "title": "The Neon Shop: Episode 4",
-      "hook": "There is only one coat like this. And I'm wearing it.",
-      "category": "Fiction series",
-      "date": "2026-11-25",
-      "duration_s": 54.7,
-      "status": "ready",
-      "base": "reels/neon-shop-ep04/",
-      "files": {
-        "video": "output/neon-shop-ep04.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "There is only one coat like this. And I'm wearing it. 🧥\n\nThe Neon Shop, episode 4. Mara meets herself, and the landlord comes to collect.\n\nFollow for episode 5.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nIs Zip gone? 👇",
-      "hashtags": [
-        "animatedseries",
-        "mystery",
-        "neon",
-        "microdrama",
-        "shortfilm"
-      ],
-      "alt_text": "Animated scene in a dark sign shop. Two identical women in matching coats face each other as glass signs read CRANE and ONE LEAVES. A tall man in a hat with a ring of glowing fuses enters, and the neon cat goes dark.",
-      "sources": [],
-      "repo": "LorneH12/neon-shop-ep04",
-      "posted": {}
-    },
-    {
-      "slug": "neon-shop-ep08",
-      "title": "The Neon Shop: Episode 8",
-      "hook": "She locked me in. Then she told me why.",
-      "category": "Fiction series",
-      "date": "2026-11-25",
-      "duration_s": 50.5,
-      "status": "ready",
-      "base": "reels/neon-shop-ep08/",
-      "files": {
-        "video": "output/neon-shop-ep08.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "She locked me in. Then she told me why. 🔒\n\nThe Neon Shop, episode 8. One minute to midnight, a bad deal, and a cat who was once a bouncer.\n\nFollow for episode 9.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nWho would you have saved? 👇",
-      "hashtags": [
-        "animatedseries",
-        "mystery",
-        "neon",
-        "microdrama",
-        "shortfilm"
-      ],
-      "alt_text": "Animated scene in a dark sign shop. A glass word reads LIE. A tall man forces the door, a neon cat blazes with light, a woman shoves her double and the cat out the door, and a red clock strikes midnight as she is left alone.",
-      "sources": [],
-      "repo": "LorneH12/neon-shop-ep08",
-      "posted": {}
-    },
-    {
-      "slug": "neon-shop-long-01",
-      "title": "The Neon Shop: Episode 1 (long)",
-      "hook": "Every dead sign on this street is a warning. Tonight, one is for me.",
-      "category": "Fiction series",
-      "date": "2026-11-25",
-      "duration_s": 181.9,
-      "status": "ready",
-      "base": "reels/neon-shop-long-01/",
-      "files": {
-        "video": "output/neon-shop-long-01.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "Every dead sign on this street is a warning. Tonight, one is for me. 🔴\n\nThe Neon Shop, episode 1. Parts 1-4. Mara fixes signs at night, Zip the neon cat complains, and a door that doesn't exist opens.\n\nWhich would you choose? Comment A (Fight Crane) or B (Hide And Wait). Find out in the next episode.\n\nFollow for episode 2.\n\nOriginal animated fiction, drawn in code, with synthetic voices.",
-      "hashtags": [
-        "animatedseries",
-        "mystery",
-        "neon",
-        "microdrama",
-        "shortfilm"
-      ],
-      "alt_text": "Animated neon mystery, episode 1, ending on two glowing choice cards: A, Fight Crane, and B, Hide And Wait.",
-      "sources": [],
-      "repo": "LorneH12/neon-shop-long-01",
-      "posted": {}
-    },
-    {
-      "slug": "neon-shop-long-02",
-      "title": "The Neon Shop: Episode 2 (long)",
-      "hook": "I threw a stool at my landlord.",
-      "category": "Fiction series",
-      "date": "2026-11-25",
-      "duration_s": 155.8,
-      "status": "ready",
-      "base": "reels/neon-shop-long-02/",
-      "files": {
-        "video": "output/neon-shop-long-02.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "I threw a stool at my landlord. 🔴\n\nThe Neon Shop, episode 2. Parts 5-7. A chase, a key ring of names, and fifty minutes to midnight.\n\nWhich would you choose? Comment A (Break The Door Down) or B (Trust Her). Find out in the next episode.\n\nFollow for episode 3.\n\nOriginal animated fiction, drawn in code, with synthetic voices.",
-      "hashtags": [
-        "animatedseries",
-        "mystery",
-        "neon",
-        "microdrama",
-        "shortfilm"
-      ],
-      "alt_text": "Animated neon mystery, episode 2, ending on two glowing choice cards: A, Break The Door Down, and B, Trust Her.",
-      "sources": [],
-      "repo": "LorneH12/neon-shop-long-02",
-      "posted": {}
-    },
-    {
-      "slug": "neon-shop-long-03",
-      "title": "The Neon Shop: Episode 3 (long)",
-      "hook": "My cat just fought my landlord.",
-      "category": "Fiction series",
-      "date": "2026-11-25",
-      "duration_s": 163.7,
-      "status": "ready",
-      "base": "reels/neon-shop-long-03/",
-      "files": {
-        "video": "output/neon-shop-long-03.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "My cat just fought my landlord. 🔴\n\nThe Neon Shop, episode 3. Parts 8-10, the season finale. One minute to midnight, one tube of glass, and one letter.\n\nWhich would you choose? Comment A (Open The Door) or B (Leave It Shut). Find out in the next episode.\n\nFollow for season 2.\n\nOriginal animated fiction, drawn in code, with synthetic voices.",
-      "hashtags": [
-        "animatedseries",
-        "mystery",
-        "neon",
-        "microdrama",
-        "shortfilm"
-      ],
-      "alt_text": "Animated neon mystery, episode 3, ending on two glowing choice cards: A, Open The Door, and B, Leave It Shut.",
-      "sources": [],
-      "repo": "LorneH12/neon-shop-long-03",
-      "posted": {}
-    },
-    {
-      "slug": "neon-anime-ep01",
-      "title": "The Neon Shop: Episode 1 (80s anime test)",
-      "hook": "Every dead sign on this street is a warning.",
-      "category": "Fiction series",
-      "date": "2026-11-26",
-      "duration_s": 48.1,
-      "status": "ready",
-      "base": "reels/neon-anime-ep01/",
-      "files": {
-        "video": "output/neon-anime-ep01.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "Every dead sign on this street is a warning. Tonight, one of them is for me. 🔴\n\nThe Neon Shop, episode 1, redrawn as an 80s anime.\n\nWhich look do you like more, this or the neon one? Comment ANIME or NEON.\n\nOriginal animated fiction, drawn in code, with synthetic voices.",
-      "hashtags": [
-        "animatedseries",
-        "anime",
-        "80sanime",
-        "mystery",
-        "neon"
-      ],
-      "alt_text": "80s-style anime: a young woman with auburn hair and a camel coat in a brick sign shop, a cat made of cyan neon tube, a board that lights up HELP, and a man in a hat waiting under a sign that reads MARA.",
-      "sources": [],
-      "repo": "LorneH12/neon-anime-ep01",
-      "posted": {}
-    },
-    {
-      "slug": "neon-gta-ep01",
-      "title": "The Neon Shop: Episode 1 (crime-saga poster test)",
-      "hook": "Every dead sign on this street is a warning.",
-      "category": "Fiction series",
-      "date": "2026-11-26",
-      "duration_s": 48.1,
-      "status": "ready",
-      "base": "reels/neon-gta-ep01/",
-      "files": {
-        "video": "output/neon-gta-ep01.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "Every dead sign on this street is a warning. Tonight, one of them is for me. 🔴\n\nThe Neon Shop, episode 1, redrawn as a crime-saga poster.\n\nWhich look wins? Comment NEON, ANIME or POSTER.\n\nOriginal animated fiction, drawn in code, with synthetic voices.",
-      "hashtags": [
-        "animatedseries",
-        "mystery",
-        "neon",
-        "comicart",
-        "shortfilm"
-      ],
-      "alt_text": "Painted comic-poster style: sunset palms over a city street, a woman with auburn hair and a teal scarf in comic panels, a cyan neon cat, a HELP sign, and a man in a hat under a sign reading MARA.",
-      "sources": [],
-      "repo": "LorneH12/neon-gta-ep01",
-      "posted": {}
-    },
-    {
-      "slug": "neon-deco-ep01",
-      "title": "The Neon Shop: Episode 1 (dark deco test)",
-      "hook": "Every dead sign on this street is a warning.",
-      "category": "Fiction series",
-      "date": "2026-11-26",
-      "duration_s": 48.1,
-      "status": "ready",
-      "base": "reels/neon-deco-ep01/",
-      "files": {
-        "video": "output/neon-deco-ep01.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "Every dead sign on this street is a warning. Tonight, one of them is for me. 🔴\n\nThe Neon Shop, episode 1, redrawn as a dark-deco noir.\n\nWhich look wins? Comment NEON, ANIME, POSTER, DECO or FUTURE.\n\nOriginal animated fiction, drawn in code, with synthetic voices.",
-      "hashtags": [
-        "animatedseries",
-        "noir",
-        "artdeco",
-        "mystery",
-        "neon"
-      ],
-      "alt_text": "Noir animation painted on black: blood-red sky, stepped art-deco towers and searchlights; a woman with a dark bob and red scarf behind a workbench in a shadowy sign shop; a cyan neon cat; a HELP sign; a man in a hat under a sign reading MARA.",
-      "sources": [],
-      "repo": "LorneH12/neon-deco-ep01",
-      "posted": {}
-    },
-    {
-      "slug": "neon-afro-ep01",
-      "title": "The Neon Shop: Episode 1 (Afrofuturist test)",
-      "hook": "Every dead sign on this street is a warning.",
-      "category": "Fiction series",
-      "date": "2026-11-26",
-      "duration_s": 48.1,
-      "status": "ready",
-      "base": "reels/neon-afro-ep01/",
-      "files": {
-        "video": "output/neon-afro-ep01.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "Every dead sign on this street is a warning. Tonight, one of them is for me. 🔴\n\nThe Neon Shop, episode 1, reimagined in an Afrofuturist city.\n\nWhich look wins? Comment NEON, ANIME, POSTER, DECO or FUTURE.\n\nOriginal animated fiction, drawn in code, with synthetic voices.",
-      "hashtags": [
-        "animatedseries",
-        "afrofuturism",
-        "mystery",
-        "neon",
-        "scifi"
-      ],
-      "alt_text": "Afrofuturist animation: violet night sky over gold-ringed towers and glowing glyph signs; a Black woman with two afro puffs and a patterned gold coat behind a workbench in a sign shop with a painted geometric mural; a cyan neon cat; a HELP sign.",
-      "sources": [],
-      "repo": "LorneH12/neon-afro-ep01",
-      "posted": {}
-    },
-    {
-      "slug": "neon-test-3d",
-      "title": "Style test A: 3D set (10 s)",
-      "hook": "HELP lights up.",
-      "category": "Fiction series",
-      "date": "2026-11-26",
-      "duration_s": 9.6,
-      "status": "ready",
-      "base": "reels/neon-test-3d/",
-      "files": {
-        "video": "output/neon-test-3d.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "Style test A: 3D. Which feels better, A or B?",
-      "hashtags": [
-        "animatedseries",
-        "neon",
-        "mystery"
-      ],
-      "alt_text": "3D toon-shaded sign shop: a woman with an auburn bob stands by a board whose pink HELP letters light her face and throw her shadow on a brick wall; a cyan neon cat glows on the wall.",
-      "sources": [],
-      "repo": "LorneH12/neon-test-3d",
-      "posted": {}
-    },
-    {
-      "slug": "neon-test-gn",
-      "title": "Style test B v2: graphic novel (10 s)",
-      "hook": "HELP lights up.",
-      "category": "Fiction series",
-      "date": "2026-11-26",
-      "duration_s": 9.6,
-      "status": "ready",
-      "base": "reels/neon-test-gn/",
-      "files": {
-        "video": "output/neon-test-gn.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "Style test B: graphic novel. Which feels better, A or B?",
-      "hashtags": [
-        "animatedseries",
-        "neon",
-        "mystery"
-      ],
-      "alt_text": "Comic page with inked panels: a woman looking down, a hand touching a probe to a dark board with a ZZT spark, a neon cat, the board lighting HEL, a splash panel where HELP slams on, and her face lit pink saying Help, Zip, pull the plug.",
-      "sources": [],
-      "repo": "LorneH12/neon-test-gn",
-      "posted": {}
-    },
-    {
-      "slug": "neon-gn-ep01",
-      "title": "The Neon Shop: Episode 1 (graphic novel)",
-      "hook": "Every dead sign on this street is a warning.",
-      "category": "Fiction series",
-      "date": "2026-11-26",
-      "duration_s": 48.1,
-      "status": "ready",
-      "base": "reels/neon-gn-ep01/",
-      "files": {
-        "video": "output/neon-gn-ep01.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "Every dead sign on this street is a warning. Tonight, one of them is for me. 🔴\n\nThe Neon Shop, episode 1.\n\nWhat do you think TOMORROW means? 👇\n\nFollow for episode 2.\n\nOriginal animated fiction, drawn in code, with synthetic voices.",
-      "hashtags": [
-        "animatedseries",
-        "graphicnovel",
-        "comics",
-        "mystery",
-        "neon"
-      ],
-      "alt_text": "Graphic-novel animation: a rainy street of dead neon signs; a woman with a dark bob and teal scarf who fixes signs; a cyan neon cat; a board that lights up HELP and then TOMORROW; outside, a sign spelling MARA switches on and a man in a hat waits under it.",
-      "sources": [],
-      "repo": "LorneH12/neon-gn-ep01",
-      "posted": {}
-    },
-    {
-      "slug": "neon-gn-ep02",
-      "title": "The Neon Shop: Episode 2 (graphic novel)",
-      "hook": "I knocked on a door that does not exist.",
-      "category": "Fiction series",
-      "date": "2026-11-26",
-      "duration_s": 55.1,
-      "status": "ready",
-      "base": "reels/neon-gn-ep02/",
-      "files": {
-        "video": "output/neon-gn-ep02.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "I knocked on a door that does not exist. 🔴\n\nThe Neon Shop, episode 2. The landlord, Mr. Crane, knows something about her mother. And the street that stops at seven now has a number nine.\n\nWould you have knocked? 👇\n\nFollow for episode 3.\n\nOriginal animated fiction, drawn in code, with synthetic voices.",
-      "hashtags": [
-        "animatedseries",
-        "graphicnovel",
-        "comics",
-        "mystery",
-        "neon"
-      ],
-      "alt_text": "Graphic-novel animation: a sign board lights NINE; a tall landlord in a fedora with a red band and a ring of keys visits the sign shop at night and tips his hat; a woman and her neon cat walk to a dead-end wall where a nailed-shut door has appeared; she knocks, the street goes dark, and OPEN lights above the door.",
-      "sources": [],
-      "repo": "LorneH12/neon-gn-ep02",
-      "posted": {}
-    },
-    {
-      "slug": "later",
-      "title": "Later (short film)",
-      "hook": "In my town, every time you say later, someone you love gets an hour older.",
-      "category": "Fiction series",
-      "date": "2026-11-30",
-      "duration_s": 270.0,
-      "status": "ready",
-      "base": "https://lorneh12.github.io/later-film/",
-      "files": {
-        "video": "output/later.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt"
-      },
-      "caption": "In my town, every time you say later, someone you love gets an hour older. ⏳\n\nThis is Nico. He said it twelve times before lunch was over. His Nana Rosa knew what every one of them cost her, and she kept asking anyway.\n\nWatch to the end. Then go find someone you've been saying later to.\n\nIf this one does well, Nico's town gets a new rule. And it's worse. So whatever you do, don't share this.\n\nOriginal animated short, made in code, with synthetic voices.",
-      "hashtags": [
-        "shortfilm",
-        "animation",
-        "grandma",
-        "family",
-        "storytime"
-      ],
-      "alt_text": "Animated short film. Flat cartoon characters in a colourful 3D town: a boy in a red hoodie, his grandmother in a blue apron, and a small tan dog. An oven timer counts each time he says later while her hair turns white. They bake bread together at sunset, and the film ends on the words Don't say later.",
-      "sources": [],
-      "repo": "LorneH12/later-film",
-      "posted": {}
-    },
-    {
-      "slug": "haboob",
-      "title": "Haboob: a monsoon night over Tempe",
-      "hook": "A wall of dust thousands of feet high rolls into Tempe at dusk. Then the storm behind it breaks open.",
-      "category": "Earth",
-      "date": "2026-12-08",
-      "duration_s": 100.0,
-      "status": "ready",
-      "base": "https://lorneh12.github.io/haboob-film/",
-      "files": {
-        "video": "video/haboob-narrated.mp4",
-        "thumbnail": "output/thumbnail.jpg",
-        "grid": "output/thumbnail-grid-3x4.jpg",
-        "caption": "output/caption.txt",
-        "srt": "output/captions.srt",
-        "figure": "index.html"
-      },
-      "caption": "A wall of dust thousands of feet high rolls into Tempe at dusk. Then the storm behind it breaks open.\n\n100 seconds over real Tempe streets: where the dust comes from, why it's dangerous, and what happens when lightning hits a power line. The recloser trips, tries again twice, locks out, and the crews bring every light back before 2 AM.\n\nTap the locked-out feeder in the interactive version to see inside the recloser.\n\nFictional grid and storm. Map data © OpenStreetMap contributors. Made in code, narrated with a synthetic voice.",
-      "hashtags": [
-        "haboob",
-        "monsoon",
-        "arizona",
-        "tempe",
-        "duststorm"
-      ],
-      "alt_text": "Animated 3D film over the real street grid of Tempe, Arizona at night. An orange wall of dust rolls across the city lights, a storm follows with lightning, feeders on a fictional power grid lock out, the customers-out counter climbs, and crews restore every light before 2 AM. Narrated, with captions.",
-      "sources": [
-        "https://www.noaa.gov/stories/haboobs-phenomena-with-unusual-name-is-no-joke",
-        "https://www.weather.gov/media/psr/Dust/2012/Iniguez_Dust_Storms_in_Arizona.pdf",
-        "https://www.cdc.gov/valley-fever/prevention/"
-      ],
-      "repo": "LorneH12/haboob-film",
-      "posted": {},
-      "aspect": "16 / 9",
-      "size": "1280 × 720",
-      "figure_label": "Interactive film",
-      "figure_note": "The live version: pick the sound, drag to look around, tap a locked-out feeder to see inside the recloser, or spread it across a wall of phones."
-    },
-    {
-      "slug": "haboob-photoreal",
-      "title": "Haboob, photoreal: a monsoon night over Tempe",
-      "hook": "The same monsoon night over Tempe, made to look like real drone footage, with an on-screen guide.",
-      "category": "Earth",
-      "date": "2026-12-10",
-      "duration_s": 100.0,
-      "status": "ready",
-      "base": "https://lorneh12.github.io/haboob-film/",
-      "files": {
-        "video": "video/haboob-photoreal.mp4",
-        "thumbnail": "output/photoreal-thumbnail.jpg",
-        "caption": "output/photoreal-caption.txt"
-      },
-      "caption": "The same monsoon night over Tempe, made to look like real drone footage, with an on-screen guide.\n\nLabels name the streets and landmarks, cards explain each change of view, and a circle marks each power line just before the lightning hits it, then turns red, amber or green as crews bring the power back before 2 AM.\n\nNot real footage: the code-made Haboob film, restyled frame by frame with an AI video model (FLUX). Fictional grid and storm. Map data © OpenStreetMap contributors. Narrated with a synthetic voice.",
-      "hashtags": [
-        "haboob",
-        "monsoon",
-        "arizona",
-        "tempe",
-        "duststorm"
-      ],
-      "alt_text": "Photoreal-looking aerial film at night over the Phoenix metro area, with on-screen labels for streets and landmarks. An orange haboob dust wall rolls across the lit city at dusk, a thunderstorm follows, and a circle outlines each power line just before lightning hits it, turning red, amber and green as crews restore power. Narration captions are shown on screen. AI-restyled from a code-rendered film; not real footage.",
-      "sources": [
-        "https://www.noaa.gov/stories/haboobs-phenomena-with-unusual-name-is-no-joke",
-        "https://www.weather.gov/media/psr/Dust/2012/Iniguez_Dust_Storms_in_Arizona.pdf",
-        "https://www.cdc.gov/valley-fever/prevention/"
-      ],
-      "repo": "LorneH12/haboob-film",
-      "posted": {},
-      "aspect": "16 / 9",
-      "size": "1280 × 720"
-    },
-    {
-      "slug": "recloser-cutaway",
-      "title": "Inside a recloser: trip, try again, lock out",
-      "hook": "What does a recloser actually do when lightning hits the line?",
-      "category": "Science",
-      "date": "2026-12-08",
-      "duration_s": 37.1,
-      "status": "ready",
-      "base": "https://lorneh12.github.io/haboob-film/",
-      "files": {
-        "video": "output/recloser.mp4",
-        "thumbnail": "output/recloser-thumbnail.jpg",
-        "caption": "output/recloser-caption.txt",
-        "figure": "recloser/index.html?seq=permanent"
-      },
-      "caption": "What does a recloser actually do when lightning hits the line?\n\nIt opens in a few hundredths of a second, waits, and tries again. If the fault was a branch or a bird and it's gone, the power stays on. If it's still there, it tries again, and then locks out until a crew finds it.\n\nA generic three-phase vacuum recloser, cut open, in slow motion. Illustrative values, made in code.",
-      "hashtags": [
-        "engineering",
-        "electricity",
-        "powergrid",
-        "howitworks",
-        "3d"
-      ],
-      "alt_text": "A 3D cutaway of a generic three-phase pole-top recloser in a pale studio, with a control console. One pole is cut open to show the vacuum interrupter contacts parting in slow motion as fault current is cleared, the recloser tries again and finally locks out; panels show the current trace, contact gap and the sequence.",
-      "sources": [
-        "https://library.e.abb.com/public/eb88819327907076c1257b1300574025/ABB%20OVR%20Reclosers%20Brochure%20Rev%20D.pdf",
-        "https://assets.new.siemens.com/siemens/assets/api/uuid:6a98c48e-6696-40a9-a08a-7b283b18a17d/ansi-mv-cmr-three-phase-flyer-en.pdf"
-      ],
-      "repo": "LorneH12/haboob-film",
-      "posted": {},
-      "aspect": "16 / 9",
-      "size": "1920 × 1080",
-      "figure_label": "Take it apart",
-      "figure_note": "The live cutaway: switch between a temporary and a permanent fault, cut a pole open, x-ray the actuators, scrub the sequence."
+     "name": "Physics FAQ: Why is the sky blue?",
+     "url": "https://math.ucr.edu/home/baez/physics/General/BlueSky/blue_sky.html"
     }
-  ]
+   ],
+   "repo": "LorneH12/why-the-sky-is-blue",
+   "posted": {}
+  },
+  {
+   "slug": "why-neon-glows",
+   "title": "Why neon glows",
+   "hook": "Most neon colors contain no neon at all.",
+   "category": "Science",
+   "date": "2026-11-24",
+   "duration_s": 45.0,
+   "status": "ready",
+   "base": "reels/why-neon-glows/",
+   "files": {
+    "video": "output/why-neon-glows.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "Most neon colors contain no neon at all. 💡\n\nNeon gas glows reddish-orange. Electricity pushes electrons through the gas, they hit atoms, and the atoms give the energy back as light.\n\nBlue comes from argon with a little mercury, often with a coating too. Many other colors come from powder inside the glass that turns ultraviolet into visible light.\n\nWhich sign color would you pick? 👇\n\nSources: Edison Tech Center; Wikipedia (Neon sign, Neon).",
+   "hashtags": [
+    "neon",
+    "science",
+    "physics",
+    "sciencefacts",
+    "didyouknow"
+   ],
+   "alt_text": "An animated neon sign lights up red on a rainy brick wall, then the view goes inside the tube where dots representing electrons and a ring-shaped atom glow. Blue, pink, green and white signs light up in turn, before the neon-free ones switch off.",
+   "sources": [
+    {
+     "name": "Edison Tech Center: Neon lamps",
+     "url": "https://edisontechcenter.org/NeonLamps.html"
+    },
+    {
+     "name": "Wikipedia: Neon sign",
+     "url": "https://en.wikipedia.org/wiki/Neon_sign"
+    },
+    {
+     "name": "Wikipedia: Neon",
+     "url": "https://en.wikipedia.org/wiki/Neon"
+    }
+   ],
+   "repo": "LorneH12/why-neon-glows",
+   "posted": {}
+  },
+  {
+   "slug": "why-mercury-is-hard",
+   "title": "Why is Mercury so hard to reach?",
+   "hook": "This spacecraft took eight years to reach Mercury.",
+   "category": "Space",
+   "date": "2026-11-25",
+   "duration_s": 39.0,
+   "status": "ready",
+   "base": "reels/why-mercury-is-hard/",
+   "files": {
+    "video": "output/why-mercury-is-hard.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "Eight years to reach Mercury. 🛰️\n\nThe Sun's gravity keeps pulling a spacecraft faster, and go too fast and you can't stop. So BepiColombo swung past Earth once, Venus twice and Mercury six times before entering orbit on November 21, 2026.\n\nA software glitch ended its engine burn early, leaving a 75-hour orbit instead of 58. ESA says no extra burns are needed. The two orbiters are due to separate December 9–10.\n\nWould you have waited eight years? 👇\n\nSources: ESA; WRAL (NASA Ambassador Tony Rice).",
+   "hashtags": [
+    "space",
+    "mercury",
+    "bepicolombo",
+    "sciencefacts",
+    "didyouknow"
+   ],
+   "alt_text": "Cut-paper animation. A spacecraft with blue solar panels falls toward a huge yellow Sun, flies past Mercury, then swings by Earth, Venus and Mercury before circling Mercury and splitting into two orbiters.",
+   "sources": [
+    {
+     "name": "ESA: BepiColombo's arrival at Mercury",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+    },
+    {
+     "name": "WRAL: BepiColombo orbits Mercury",
+     "url": "https://www.wral.com/weather/bepicolombo-nov-2026/"
+    }
+   ],
+   "repo": "LorneH12/why-mercury-is-hard",
+   "posted": {}
+  },
+  {
+   "slug": "one-rock-245-animals",
+   "title": "245 animals in one rock",
+   "hook": "245 animals lived in this one rock.",
+   "category": "Ocean",
+   "date": "2026-11-25",
+   "duration_s": 37.8,
+   "status": "ready",
+   "base": "reels/one-rock-245-animals/",
+   "files": {
+    "video": "output/one-rock-245-animals.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "One deep-sea rock, 245 animals. 🪨\n\nScientists examined 244 fist-sized nodules from the Pacific seafloor, 4 to 6 km down, and found 4,139 animals. The average was 17 per rock. One held 245.\n\nThe rocks grow a few millimeters in a million years, and they're rich in metal.\n\nMine them or leave them? 👇\n\nSource: Scientific Reports (2026), via MARUM and ScienceDaily.",
+   "hashtags": [
+    "ocean",
+    "deepsea",
+    "marinebiology",
+    "sciencefacts",
+    "didyouknow"
+   ],
+   "alt_text": "Cut-paper animation of a dark seafloor rock covered in tiny colorful animals, compared with a fist, shown deep in the Pacific, then lifted by a yellow mining claw.",
+   "sources": [
+    {
+     "name": "ScienceDaily: animals living in deep-sea nodules",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261114202133.htm"
+    },
+    {
+     "name": "Scientific Reports paper (DOI)",
+     "url": "https://doi.org/10.1038/s41598-026-76737-w"
+    }
+   ],
+   "repo": "LorneH12/one-rock-245-animals",
+   "posted": {}
+  },
+  {
+   "slug": "how-el-nino-works",
+   "title": "How El Niño changes winter",
+   "hook": "Warm water in one place can bring rain far away.",
+   "category": "Earth",
+   "date": "2026-11-25",
+   "duration_s": 37.2,
+   "status": "ready",
+   "base": "reels/how-el-nino-works/",
+   "files": {
+    "video": "output/how-el-nino-works.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "Warm water in one place, rain far away. 🌧️\n\nIn El Niño, Pacific trade winds weaken and warm water moves back toward the Americas. The jet stream shifts south. The Gulf Coast and Southeast tend wetter, and the northern U.S. tends warmer and drier.\n\nForecasters put the chance of strong to very strong El Niño lasting through January–March 2027 at roughly 80% (November 19 update). That's odds, not a promise.\n\nWhat's winter doing where you are? 👇\n\nSources: NOAA; Drought.gov.",
+   "hashtags": [
+    "elnino",
+    "weather",
+    "climate",
+    "sciencefacts",
+    "didyouknow"
+   ],
+   "alt_text": "Cut-paper animation of the Pacific Ocean: wind arrows weaken, a patch of warm orange water slides east, the jet stream moves south across a schematic U.S. map, and dice land on sixes.",
+   "sources": [
+    {
+     "name": "NOAA Ocean Service: El Niño and La Niña",
+     "url": "https://oceanservice.noaa.gov/facts/ninonina.html"
+    },
+    {
+     "name": "Drought.gov, November 19, 2026",
+     "url": "https://www.drought.gov/news/strong-el-nino-tilts-odds-toward-wetter-winter-across-southeast-2026-11-19"
+    }
+   ],
+   "repo": "LorneH12/how-el-nino-works",
+   "posted": {}
+  },
+  {
+   "slug": "other-worlds-02-rain",
+   "title": "Same Question, Different World 2: Rain",
+   "hook": "There is a world where it may rain iron.",
+   "category": "Space",
+   "date": "2026-11-25",
+   "duration_s": 36.1,
+   "status": "ready",
+   "base": "reels/other-worlds-02-rain/",
+   "files": {
+    "video": "output/other-worlds-02-rain.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "There is a world where it may rain iron. ☄️\n\nOn Earth, rain is water. On Titan, at −179 °C, methane makes the rain, rivers and seas. On WASP-76b, winds carry iron vapor to the cooler night side, where astronomers suspect it condenses and falls.\n\nSame Question, Different World, part 2. Part 1: why our sky is blue and the Moon's is black.\n\nNext: sunsets. Which world should we visit? 👇\n\nSources: NASA; ESO.",
+   "hashtags": [
+    "space",
+    "exoplanet",
+    "titan",
+    "sciencefacts",
+    "didyouknow"
+   ],
+   "alt_text": "Cut-paper animation of rain on three worlds: gray iron drops under red clouds, blue water over a person with an umbrella, and pale methane drops over an orange landscape on Saturn's moon Titan.",
+   "sources": [
+    {
+     "name": "NASA: Titan",
+     "url": "https://science.nasa.gov/saturn/moons/titan/"
+    },
+    {
+     "name": "NASA: Titan facts",
+     "url": "https://science.nasa.gov/saturn/moons/titan/facts/"
+    },
+    {
+     "name": "ESO: planet where it rains iron (2020)",
+     "url": "https://www.eso.org/public/news/eso2005/"
+    }
+   ],
+   "repo": "LorneH12/other-worlds-02-rain",
+   "posted": {}
+  },
+  {
+   "slug": "is-water-wet",
+   "title": "Is water wet?",
+   "hook": "Is water wet? Science and the dictionary disagree.",
+   "category": "Science",
+   "date": "2026-11-25",
+   "duration_s": 44.4,
+   "status": "ready",
+   "base": "reels/is-water-wet/",
+   "files": {
+    "video": "output/is-water-wet.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "Is water wet? 💧\n\nIn science, wetting is what a liquid does to a surface. By that rule, water makes other things wet.\n\nDictionaries split. Dictionary.com says wet means moistened, covered or soaked. Wiktionary says it can mean made up of liquid, and by that rule water is wet.\n\nOur verdict: wet is what happens to the dry thing. Team Wet or Team Not Wet? 👇\n\nSources: USGS; Wikipedia (Wetting); Dictionary.com; Wiktionary.",
+   "hashtags": [
+    "iswaterwet",
+    "science",
+    "debate",
+    "sciencefacts",
+    "didyouknow"
+   ],
+   "alt_text": "Cut-paper animation. A frowning water drop asks if it is wet. Drops soak a towel, a drop spreads on one surface and beads on another, a dictionary opens, and a verdict reads: wet is what happens to the dry thing.",
+   "sources": [
+    {
+     "name": "USGS: Adhesion and cohesion of water",
+     "url": "https://www.usgs.gov/special-topics/water-science-school/science/adhesion-and-cohesion-water"
+    },
+    {
+     "name": "Wikipedia: Wetting",
+     "url": "https://en.wikipedia.org/wiki/Wetting"
+    },
+    {
+     "name": "Dictionary.com: wet",
+     "url": "https://www.dictionary.com/browse/wet"
+    },
+    {
+     "name": "Wiktionary: wet",
+     "url": "https://en.wiktionary.org/wiki/wet"
+    }
+   ],
+   "repo": "LorneH12/is-water-wet",
+   "posted": {}
+  },
+  {
+   "slug": "other-worlds-03-sunsets",
+   "title": "Same Question, Different World 3: Sunsets",
+   "hook": "On Mars, the sunset is blue.",
+   "category": "Space",
+   "date": "2026-11-25",
+   "duration_s": 34.6,
+   "status": "ready",
+   "base": "reels/other-worlds-03-sunsets/",
+   "files": {
+    "video": "output/other-worlds-03-sunsets.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "On Mars, the sunset is blue. 🔵\n\nEarth's air scatters blue away, so red gets through. Martian dust is fine enough to let blue through best and keep it near the Sun. Curiosity saw it in color on April 15, 2015.\n\nUranus here is a NASA simulation. The Moon's sky just stays black.\n\nSame Question, Different World, part 3. Next: snow. Which sunset would you watch? 👇\n\nSources: NASA; JPL; Royal Museums Greenwich.",
+   "hashtags": [
+    "space",
+    "mars",
+    "sunset",
+    "sciencefacts",
+    "didyouknow"
+   ],
+   "alt_text": "Cut-paper animation of sunsets: blue rings around a small Sun over red Martian ground with a rover, orange layers on Earth, blue layers for Uranus, and a black Moon sky with an astronaut.",
+   "sources": [
+    {
+     "name": "NASA: Sunset in Mars' Gale Crater",
+     "url": "https://science.nasa.gov/resource/sunset-at-mars-gale-crater-curiosity"
+    },
+    {
+     "name": "JPL: Curiosity views serene sundown",
+     "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-rover-views-serene-sundown-on-mars/"
+    },
+    {
+     "name": "NASA: simulated sunsets on other worlds",
+     "url": "https://www.nasa.gov/solar-system/nasa-scientist-simulates-sunsets-on-other-worlds/"
+    },
+    {
+     "name": "NASA Space Place: blue sky",
+     "url": "https://spaceplace.nasa.gov/blue-sky/en/"
+    },
+    {
+     "name": "Royal Museums Greenwich",
+     "url": "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue"
+    }
+   ],
+   "repo": "LorneH12/other-worlds-03-sunsets",
+   "posted": {}
+  },
+  {
+   "slug": "other-worlds-04-snow",
+   "title": "Same Question, Different World 4: Snow",
+   "hook": "On Mars, snowflakes may be cubes.",
+   "category": "Space",
+   "date": "2026-11-25",
+   "duration_s": 39.0,
+   "status": "ready",
+   "base": "reels/other-worlds-04-snow/",
+   "files": {
+    "video": "output/other-worlds-04-snow.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "On Mars, snowflakes may be cubes. 🧊\n\nEarth's have six sides because of how water molecules line up. Mars also has dry-ice snow, and its fourfold symmetry means scientists expect tiny cubes. As of 2022, nobody had pictured it falling.\n\nOn Enceladus, jets spray ice and most falls back like snow.\n\nSame Question, Different World, part 4. Next: how long is a day? 👇\n\nSources: NASA JPL; NASA; NOAA.",
+   "hashtags": [
+    "space",
+    "mars",
+    "snow",
+    "sciencefacts",
+    "didyouknow"
+   ],
+   "alt_text": "Cut-paper animation: a large ice cube falls on Mars, a six-armed snowflake falls on Earth, carbon dioxide molecules appear, and ice jets spray from Enceladus beside Saturn.",
+   "sources": [
+    {
+     "name": "NASA JPL: Winter wonderland on Mars (2022)",
+     "url": "https://www.jpl.nasa.gov/news/nasa-explores-a-winter-wonderland-on-mars/"
+    },
+    {
+     "name": "NASA: Enceladus",
+     "url": "https://science.nasa.gov/saturn/moons/enceladus/"
+    },
+    {
+     "name": "NOAA: How snowflakes form",
+     "url": "https://www.noaa.gov/stories/how-do-snowflakes-form-science-behind-snow"
+    }
+   ],
+   "repo": "LorneH12/other-worlds-04-snow",
+   "posted": {}
+  },
+  {
+   "slug": "hera-crash-site",
+   "title": "We hit an asteroid. Here's what it did.",
+   "hook": "We hit an asteroid. Now we've gone back to look.",
+   "category": "Space",
+   "date": "2026-11-25",
+   "duration_s": 41.8,
+   "status": "ready",
+   "base": "reels/hera-crash-site/",
+   "files": {
+    "video": "output/hera-crash-site.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "We hit an asteroid. Now we've gone back to look. ☄️\n\nOn September 26, 2022, NASA's DART hit Dimorphos on purpose and shortened its orbit by 33 minutes. Today ESA's Hera showed what happened: one face flattened into a stadium-sized crater, a wild tumble, and hundreds of boulders flying around the pair. The rest looks unchanged.\n\nESA calls these first images the beginning. Hera moves in to about 13 km in December.\n\nWhich result surprised you? 👇\n\nSource: ESA, November 25, 2026.",
+   "hashtags": [
+    "space",
+    "asteroid",
+    "hera",
+    "sciencefacts",
+    "didyouknow"
+   ],
+   "alt_text": "Cut-paper animation. A gray asteroid is struck by a small spacecraft, its orbit shrinks, the Hera spacecraft arrives, a flattened crater is circled beside a stadium, and boulders circle the tumbling rock.",
+   "sources": [
+    {
+     "name": "ESA: Hera reveals stadium-sized asteroid crater (Nov 25, 2026)",
+     "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact"
+    },
+    {
+     "name": "NASA: DART",
+     "url": "https://science.nasa.gov/mission/dart/"
+    }
+   ],
+   "repo": "LorneH12/hera-crash-site",
+   "posted": {}
+  },
+  {
+   "slug": "neon-shop-ep01",
+   "title": "The Neon Shop: Episode 1",
+   "hook": "Every dead sign on this street is a warning. Tonight, one is for me.",
+   "category": "Fiction series",
+   "date": "2026-11-25",
+   "duration_s": 48.1,
+   "status": "ready",
+   "base": "reels/neon-shop-ep01/",
+   "files": {
+    "video": "output/neon-shop-ep01.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "Every dead sign on this street is a warning. Tonight, one is for me. 🔴\n\nThe Neon Shop, episode 1. Mara fixes signs at night. Zip, a neon cat, complains. Then a sign with her missing mother's mark lights up, and it was never plugged in.\n\nFollow for episode 2.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nWho is waiting under the sign? 👇",
+   "hashtags": [
+    "animatedseries",
+    "mystery",
+    "neon",
+    "microdrama",
+    "shortfilm"
+   ],
+   "alt_text": "Animated night scene. A sign repairer in a long coat with a glowing green neon cat on her shoulder lights a sign spelling HELP and TOMORROW. Outside, a blue sign reads MARA and a tall man in a hat stands beneath it holding a ring of fuses.",
+   "sources": [],
+   "repo": "LorneH12/neon-shop-ep01",
+   "posted": {}
+  },
+  {
+   "slug": "neon-shop-ep03",
+   "title": "The Neon Shop: Episode 3",
+   "hook": "Number nine doesn't exist. So why is it open?",
+   "category": "Fiction series",
+   "date": "2026-11-25",
+   "duration_s": 47.3,
+   "status": "ready",
+   "base": "reels/neon-shop-ep03/",
+   "files": {
+    "video": "output/neon-shop-ep03.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "Number nine doesn't exist. So why is it open? 🚪\n\nThe Neon Shop, episode 3. Meet Mara, who is done waiting, and Zip, a neon cat sign who would rather not.\n\nFollow for episode 4.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nWould you have turned around? 👇",
+   "hashtags": [
+    "animatedseries",
+    "mystery",
+    "neon",
+    "microdrama",
+    "shortfilm"
+   ],
+   "alt_text": "Animated night scene. A woman in a long coat with a glowing green neon cat on her shoulder stands at a door marked 9 under an OPEN sign, enters a mirrored sign shop, finds glass reading DONT TURN, and sees a figure in the same coat.",
+   "sources": [],
+   "repo": "LorneH12/neon-shop-ep03",
+   "posted": {}
+  },
+  {
+   "slug": "neon-shop-ep05",
+   "title": "The Neon Shop: Episode 5",
+   "hook": "He put my best friend in his pocket.",
+   "category": "Fiction series",
+   "date": "2026-11-25",
+   "duration_s": 54.3,
+   "status": "ready",
+   "base": "reels/neon-shop-ep05/",
+   "files": {
+    "video": "output/neon-shop-ep05.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "He put my best friend in his pocket. 🐈\n\nThe Neon Shop, episode 5. Mara throws a stool at her landlord and chases him past a hundred dead signs.\n\nFollow for episode 6.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nWhose name is on the next fuse? 👇",
+   "hashtags": [
+    "animatedseries",
+    "mystery",
+    "neon",
+    "microdrama",
+    "shortfilm"
+   ],
+   "alt_text": "Animated scene in a dark sign shop. A woman throws a stool at a tall landlord and knocks off his hat, chases him down a corridor of signs that light up with names, relights her neon cat, and finds a glowing fuse tagged INES as a sign reading WAIT lights.",
+   "sources": [],
+   "repo": "LorneH12/neon-shop-ep05",
+   "posted": {}
+  },
+  {
+   "slug": "neon-shop-ep06",
+   "title": "The Neon Shop: Episode 6",
+   "hook": "My mother is on a key ring.",
+   "category": "Fiction series",
+   "date": "2026-11-25",
+   "duration_s": 57.3,
+   "status": "ready",
+   "base": "reels/neon-shop-ep06/",
+   "files": {
+    "video": "output/neon-shop-ep06.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "My mother is on a key ring. 🔑\n\nThe Neon Shop, episode 6. Nine years ago, Ines hung up her coat and lit one word. Mara has read it wrong ever since.\n\nFollow for episode 7.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nWould you take the trade? 👇",
+   "hashtags": [
+    "animatedseries",
+    "mystery",
+    "neon",
+    "microdrama",
+    "shortfilm"
+   ],
+   "alt_text": "Animated scene. A gloved hand holds a ring of fuses with a tag reading INES. In a warm flashback a mother hangs up her coat beside a sleeping girl, lights a sign reading WAIT, and walks out to a man in the rain. A red neon clock then shows eleven.",
+   "sources": [],
+   "repo": "LorneH12/neon-shop-ep06",
+   "posted": {}
+  },
+  {
+   "slug": "neon-shop-ep07",
+   "title": "The Neon Shop: Episode 7",
+   "hook": "Every sign on this street was once a person.",
+   "category": "Fiction series",
+   "date": "2026-11-25",
+   "duration_s": 54.3,
+   "status": "ready",
+   "base": "reels/neon-shop-ep07/",
+   "files": {
+    "video": "output/neon-shop-ep07.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "Every sign on this street was once a person. 💡\n\nThe Neon Shop, episode 7. Fifty minutes to midnight, and Mara still won't ask for help. Then she finds a board with no name.\n\nFollow for episode 8.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nWhy did she lock the door? 👇",
+   "hashtags": [
+    "animatedseries",
+    "mystery",
+    "neon",
+    "microdrama",
+    "shortfilm"
+   ],
+   "alt_text": "Animated scene. A woman with a neon cat walks a corridor of glowing signs reading ALMA, THEO, RUTH, OTIS and PETE, finds a blank board that begins to spell her name, and is locked in by her double, who holds a key.",
+   "sources": [],
+   "repo": "LorneH12/neon-shop-ep07",
+   "posted": {}
+  },
+  {
+   "slug": "neon-shop-ep09",
+   "title": "The Neon Shop: Episode 9",
+   "hook": "Now I'm the one sending messages.",
+   "category": "Fiction series",
+   "date": "2026-11-25",
+   "duration_s": 55.9,
+   "status": "ready",
+   "base": "reels/neon-shop-ep09/",
+   "files": {
+    "video": "output/neon-shop-ep09.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "Now I'm the one sending messages. ✍️\n\nThe Neon Shop, episode 9. Mara has never asked anyone for help. Now it's the only word she can send.\n\nFollow for episode 10.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nWhat would your one word be? 👇",
+   "hashtags": [
+    "animatedseries",
+    "mystery",
+    "neon",
+    "microdrama",
+    "shortfilm"
+   ],
+   "alt_text": "Animated scene. A woman alone in a dark shop bends glowing glass words HELP, NINE and DONT TURN while watching herself through a rippling wall. Then an amber word she did not write lights up: HERE.",
+   "sources": [],
+   "repo": "LorneH12/neon-shop-ep09",
+   "posted": {}
+  },
+  {
+   "slug": "neon-shop-ep10",
+   "title": "The Neon Shop: Episode 10",
+   "hook": "I could write any word, except that one.",
+   "category": "Fiction series",
+   "date": "2026-11-25",
+   "duration_s": 59.6,
+   "status": "ready",
+   "base": "reels/neon-shop-ep10/",
+   "files": {
+    "video": "output/neon-shop-ep10.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "I could write any word, except that one. 💡\n\nThe Neon Shop, episode 10. The season finale. One tube of glass, one letter, and a mother on the other side of the wall.\n\nFollow for season 2.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nDo you open number eleven? 👇",
+   "hashtags": [
+    "animatedseries",
+    "mystery",
+    "neon",
+    "microdrama",
+    "shortfilm"
+   ],
+   "alt_text": "Animated finale. Blue U and amber S light up together, a corridor of name signs glows, a ring of fuses bursts into colored lights, people step out, and a mother and daughter embrace. At dawn a pink door marked 11 appears.",
+   "sources": [],
+   "repo": "LorneH12/neon-shop-ep10",
+   "posted": {}
+  },
+  {
+   "slug": "neon-shop-ep02",
+   "title": "The Neon Shop: Episode 2",
+   "hook": "I asked a dead sign where it was. It answered.",
+   "category": "Fiction series",
+   "date": "2026-11-25",
+   "duration_s": 55.1,
+   "status": "ready",
+   "base": "reels/neon-shop-ep02/",
+   "files": {
+    "video": "output/neon-shop-ep02.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "I asked a dead sign where it was. It answered. 🔴\n\nThe Neon Shop, episode 2. There is no number nine on this street, and the landlord is a little too polite.\n\nFollow for episode 3.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nWould you knock? 👇",
+   "hashtags": [
+    "animatedseries",
+    "mystery",
+    "neon",
+    "microdrama",
+    "shortfilm"
+   ],
+   "alt_text": "Animated night scene. A woman with a neon cat on her shoulder sees a sign light up reading NINE. A tall landlord in a hat visits. Outside, she knocks on a painted-over door marked 9, every sign goes dark, and a teal sign lights up reading OPEN.",
+   "sources": [],
+   "repo": "LorneH12/neon-shop-ep02",
+   "posted": {}
+  },
+  {
+   "slug": "neon-shop-ep04",
+   "title": "The Neon Shop: Episode 4",
+   "hook": "There is only one coat like this. And I'm wearing it.",
+   "category": "Fiction series",
+   "date": "2026-11-25",
+   "duration_s": 54.7,
+   "status": "ready",
+   "base": "reels/neon-shop-ep04/",
+   "files": {
+    "video": "output/neon-shop-ep04.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "There is only one coat like this. And I'm wearing it. 🧥\n\nThe Neon Shop, episode 4. Mara meets herself, and the landlord comes to collect.\n\nFollow for episode 5.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nIs Zip gone? 👇",
+   "hashtags": [
+    "animatedseries",
+    "mystery",
+    "neon",
+    "microdrama",
+    "shortfilm"
+   ],
+   "alt_text": "Animated scene in a dark sign shop. Two identical women in matching coats face each other as glass signs read CRANE and ONE LEAVES. A tall man in a hat with a ring of glowing fuses enters, and the neon cat goes dark.",
+   "sources": [],
+   "repo": "LorneH12/neon-shop-ep04",
+   "posted": {}
+  },
+  {
+   "slug": "neon-shop-ep08",
+   "title": "The Neon Shop: Episode 8",
+   "hook": "She locked me in. Then she told me why.",
+   "category": "Fiction series",
+   "date": "2026-11-25",
+   "duration_s": 50.5,
+   "status": "ready",
+   "base": "reels/neon-shop-ep08/",
+   "files": {
+    "video": "output/neon-shop-ep08.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "She locked me in. Then she told me why. 🔒\n\nThe Neon Shop, episode 8. One minute to midnight, a bad deal, and a cat who was once a bouncer.\n\nFollow for episode 9.\n\nOriginal animated fiction, drawn in code, with synthetic voices.\n\nWho would you have saved? 👇",
+   "hashtags": [
+    "animatedseries",
+    "mystery",
+    "neon",
+    "microdrama",
+    "shortfilm"
+   ],
+   "alt_text": "Animated scene in a dark sign shop. A glass word reads LIE. A tall man forces the door, a neon cat blazes with light, a woman shoves her double and the cat out the door, and a red clock strikes midnight as she is left alone.",
+   "sources": [],
+   "repo": "LorneH12/neon-shop-ep08",
+   "posted": {}
+  },
+  {
+   "slug": "neon-shop-long-01",
+   "title": "The Neon Shop: Episode 1 (long)",
+   "hook": "Every dead sign on this street is a warning. Tonight, one is for me.",
+   "category": "Fiction series",
+   "date": "2026-11-25",
+   "duration_s": 181.9,
+   "status": "ready",
+   "base": "reels/neon-shop-long-01/",
+   "files": {
+    "video": "output/neon-shop-long-01.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "Every dead sign on this street is a warning. Tonight, one is for me. 🔴\n\nThe Neon Shop, episode 1. Parts 1-4. Mara fixes signs at night, Zip the neon cat complains, and a door that doesn't exist opens.\n\nWhich would you choose? Comment A (Fight Crane) or B (Hide And Wait). Find out in the next episode.\n\nFollow for episode 2.\n\nOriginal animated fiction, drawn in code, with synthetic voices.",
+   "hashtags": [
+    "animatedseries",
+    "mystery",
+    "neon",
+    "microdrama",
+    "shortfilm"
+   ],
+   "alt_text": "Animated neon mystery, episode 1, ending on two glowing choice cards: A, Fight Crane, and B, Hide And Wait.",
+   "sources": [],
+   "repo": "LorneH12/neon-shop-long-01",
+   "posted": {}
+  },
+  {
+   "slug": "neon-shop-long-02",
+   "title": "The Neon Shop: Episode 2 (long)",
+   "hook": "I threw a stool at my landlord.",
+   "category": "Fiction series",
+   "date": "2026-11-25",
+   "duration_s": 155.8,
+   "status": "ready",
+   "base": "reels/neon-shop-long-02/",
+   "files": {
+    "video": "output/neon-shop-long-02.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "I threw a stool at my landlord. 🔴\n\nThe Neon Shop, episode 2. Parts 5-7. A chase, a key ring of names, and fifty minutes to midnight.\n\nWhich would you choose? Comment A (Break The Door Down) or B (Trust Her). Find out in the next episode.\n\nFollow for episode 3.\n\nOriginal animated fiction, drawn in code, with synthetic voices.",
+   "hashtags": [
+    "animatedseries",
+    "mystery",
+    "neon",
+    "microdrama",
+    "shortfilm"
+   ],
+   "alt_text": "Animated neon mystery, episode 2, ending on two glowing choice cards: A, Break The Door Down, and B, Trust Her.",
+   "sources": [],
+   "repo": "LorneH12/neon-shop-long-02",
+   "posted": {}
+  },
+  {
+   "slug": "neon-shop-long-03",
+   "title": "The Neon Shop: Episode 3 (long)",
+   "hook": "My cat just fought my landlord.",
+   "category": "Fiction series",
+   "date": "2026-11-25",
+   "duration_s": 163.7,
+   "status": "ready",
+   "base": "reels/neon-shop-long-03/",
+   "files": {
+    "video": "output/neon-shop-long-03.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "My cat just fought my landlord. 🔴\n\nThe Neon Shop, episode 3. Parts 8-10, the season finale. One minute to midnight, one tube of glass, and one letter.\n\nWhich would you choose? Comment A (Open The Door) or B (Leave It Shut). Find out in the next episode.\n\nFollow for season 2.\n\nOriginal animated fiction, drawn in code, with synthetic voices.",
+   "hashtags": [
+    "animatedseries",
+    "mystery",
+    "neon",
+    "microdrama",
+    "shortfilm"
+   ],
+   "alt_text": "Animated neon mystery, episode 3, ending on two glowing choice cards: A, Open The Door, and B, Leave It Shut.",
+   "sources": [],
+   "repo": "LorneH12/neon-shop-long-03",
+   "posted": {}
+  },
+  {
+   "slug": "neon-anime-ep01",
+   "title": "The Neon Shop: Episode 1 (80s anime test)",
+   "hook": "Every dead sign on this street is a warning.",
+   "category": "Fiction series",
+   "date": "2026-11-26",
+   "duration_s": 48.1,
+   "status": "ready",
+   "base": "reels/neon-anime-ep01/",
+   "files": {
+    "video": "output/neon-anime-ep01.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "Every dead sign on this street is a warning. Tonight, one of them is for me. 🔴\n\nThe Neon Shop, episode 1, redrawn as an 80s anime.\n\nWhich look do you like more, this or the neon one? Comment ANIME or NEON.\n\nOriginal animated fiction, drawn in code, with synthetic voices.",
+   "hashtags": [
+    "animatedseries",
+    "anime",
+    "80sanime",
+    "mystery",
+    "neon"
+   ],
+   "alt_text": "80s-style anime: a young woman with auburn hair and a camel coat in a brick sign shop, a cat made of cyan neon tube, a board that lights up HELP, and a man in a hat waiting under a sign that reads MARA.",
+   "sources": [],
+   "repo": "LorneH12/neon-anime-ep01",
+   "posted": {}
+  },
+  {
+   "slug": "neon-gta-ep01",
+   "title": "The Neon Shop: Episode 1 (crime-saga poster test)",
+   "hook": "Every dead sign on this street is a warning.",
+   "category": "Fiction series",
+   "date": "2026-11-26",
+   "duration_s": 48.1,
+   "status": "ready",
+   "base": "reels/neon-gta-ep01/",
+   "files": {
+    "video": "output/neon-gta-ep01.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "Every dead sign on this street is a warning. Tonight, one of them is for me. 🔴\n\nThe Neon Shop, episode 1, redrawn as a crime-saga poster.\n\nWhich look wins? Comment NEON, ANIME or POSTER.\n\nOriginal animated fiction, drawn in code, with synthetic voices.",
+   "hashtags": [
+    "animatedseries",
+    "mystery",
+    "neon",
+    "comicart",
+    "shortfilm"
+   ],
+   "alt_text": "Painted comic-poster style: sunset palms over a city street, a woman with auburn hair and a teal scarf in comic panels, a cyan neon cat, a HELP sign, and a man in a hat under a sign reading MARA.",
+   "sources": [],
+   "repo": "LorneH12/neon-gta-ep01",
+   "posted": {}
+  },
+  {
+   "slug": "neon-deco-ep01",
+   "title": "The Neon Shop: Episode 1 (dark deco test)",
+   "hook": "Every dead sign on this street is a warning.",
+   "category": "Fiction series",
+   "date": "2026-11-26",
+   "duration_s": 48.1,
+   "status": "ready",
+   "base": "reels/neon-deco-ep01/",
+   "files": {
+    "video": "output/neon-deco-ep01.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "Every dead sign on this street is a warning. Tonight, one of them is for me. 🔴\n\nThe Neon Shop, episode 1, redrawn as a dark-deco noir.\n\nWhich look wins? Comment NEON, ANIME, POSTER, DECO or FUTURE.\n\nOriginal animated fiction, drawn in code, with synthetic voices.",
+   "hashtags": [
+    "animatedseries",
+    "noir",
+    "artdeco",
+    "mystery",
+    "neon"
+   ],
+   "alt_text": "Noir animation painted on black: blood-red sky, stepped art-deco towers and searchlights; a woman with a dark bob and red scarf behind a workbench in a shadowy sign shop; a cyan neon cat; a HELP sign; a man in a hat under a sign reading MARA.",
+   "sources": [],
+   "repo": "LorneH12/neon-deco-ep01",
+   "posted": {}
+  },
+  {
+   "slug": "neon-afro-ep01",
+   "title": "The Neon Shop: Episode 1 (Afrofuturist test)",
+   "hook": "Every dead sign on this street is a warning.",
+   "category": "Fiction series",
+   "date": "2026-11-26",
+   "duration_s": 48.1,
+   "status": "ready",
+   "base": "reels/neon-afro-ep01/",
+   "files": {
+    "video": "output/neon-afro-ep01.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "Every dead sign on this street is a warning. Tonight, one of them is for me. 🔴\n\nThe Neon Shop, episode 1, reimagined in an Afrofuturist city.\n\nWhich look wins? Comment NEON, ANIME, POSTER, DECO or FUTURE.\n\nOriginal animated fiction, drawn in code, with synthetic voices.",
+   "hashtags": [
+    "animatedseries",
+    "afrofuturism",
+    "mystery",
+    "neon",
+    "scifi"
+   ],
+   "alt_text": "Afrofuturist animation: violet night sky over gold-ringed towers and glowing glyph signs; a Black woman with two afro puffs and a patterned gold coat behind a workbench in a sign shop with a painted geometric mural; a cyan neon cat; a HELP sign.",
+   "sources": [],
+   "repo": "LorneH12/neon-afro-ep01",
+   "posted": {}
+  },
+  {
+   "slug": "neon-test-3d",
+   "title": "Style test A: 3D set (10 s)",
+   "hook": "HELP lights up.",
+   "category": "Fiction series",
+   "date": "2026-11-26",
+   "duration_s": 9.6,
+   "status": "ready",
+   "base": "reels/neon-test-3d/",
+   "files": {
+    "video": "output/neon-test-3d.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "Style test A: 3D. Which feels better, A or B?",
+   "hashtags": [
+    "animatedseries",
+    "neon",
+    "mystery"
+   ],
+   "alt_text": "3D toon-shaded sign shop: a woman with an auburn bob stands by a board whose pink HELP letters light her face and throw her shadow on a brick wall; a cyan neon cat glows on the wall.",
+   "sources": [],
+   "repo": "LorneH12/neon-test-3d",
+   "posted": {}
+  },
+  {
+   "slug": "neon-test-gn",
+   "title": "Style test B v2: graphic novel (10 s)",
+   "hook": "HELP lights up.",
+   "category": "Fiction series",
+   "date": "2026-11-26",
+   "duration_s": 9.6,
+   "status": "ready",
+   "base": "reels/neon-test-gn/",
+   "files": {
+    "video": "output/neon-test-gn.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "Style test B: graphic novel. Which feels better, A or B?",
+   "hashtags": [
+    "animatedseries",
+    "neon",
+    "mystery"
+   ],
+   "alt_text": "Comic page with inked panels: a woman looking down, a hand touching a probe to a dark board with a ZZT spark, a neon cat, the board lighting HEL, a splash panel where HELP slams on, and her face lit pink saying Help, Zip, pull the plug.",
+   "sources": [],
+   "repo": "LorneH12/neon-test-gn",
+   "posted": {}
+  },
+  {
+   "slug": "neon-gn-ep01",
+   "title": "The Neon Shop: Episode 1 (graphic novel)",
+   "hook": "Every dead sign on this street is a warning.",
+   "category": "Fiction series",
+   "date": "2026-11-26",
+   "duration_s": 48.1,
+   "status": "ready",
+   "base": "reels/neon-gn-ep01/",
+   "files": {
+    "video": "output/neon-gn-ep01.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "Every dead sign on this street is a warning. Tonight, one of them is for me. 🔴\n\nThe Neon Shop, episode 1.\n\nWhat do you think TOMORROW means? 👇\n\nFollow for episode 2.\n\nOriginal animated fiction, drawn in code, with synthetic voices.",
+   "hashtags": [
+    "animatedseries",
+    "graphicnovel",
+    "comics",
+    "mystery",
+    "neon"
+   ],
+   "alt_text": "Graphic-novel animation: a rainy street of dead neon signs; a woman with a dark bob and teal scarf who fixes signs; a cyan neon cat; a board that lights up HELP and then TOMORROW; outside, a sign spelling MARA switches on and a man in a hat waits under it.",
+   "sources": [],
+   "repo": "LorneH12/neon-gn-ep01",
+   "posted": {}
+  },
+  {
+   "slug": "neon-gn-ep02",
+   "title": "The Neon Shop: Episode 2 (graphic novel)",
+   "hook": "I knocked on a door that does not exist.",
+   "category": "Fiction series",
+   "date": "2026-11-26",
+   "duration_s": 55.1,
+   "status": "ready",
+   "base": "reels/neon-gn-ep02/",
+   "files": {
+    "video": "output/neon-gn-ep02.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "I knocked on a door that does not exist. 🔴\n\nThe Neon Shop, episode 2. The landlord, Mr. Crane, knows something about her mother. And the street that stops at seven now has a number nine.\n\nWould you have knocked? 👇\n\nFollow for episode 3.\n\nOriginal animated fiction, drawn in code, with synthetic voices.",
+   "hashtags": [
+    "animatedseries",
+    "graphicnovel",
+    "comics",
+    "mystery",
+    "neon"
+   ],
+   "alt_text": "Graphic-novel animation: a sign board lights NINE; a tall landlord in a fedora with a red band and a ring of keys visits the sign shop at night and tips his hat; a woman and her neon cat walk to a dead-end wall where a nailed-shut door has appeared; she knocks, the street goes dark, and OPEN lights above the door.",
+   "sources": [],
+   "repo": "LorneH12/neon-gn-ep02",
+   "posted": {}
+  },
+  {
+   "slug": "later",
+   "title": "Later (short film)",
+   "hook": "In my town, every time you say later, someone you love gets an hour older.",
+   "category": "Fiction series",
+   "date": "2026-11-30",
+   "duration_s": 270.0,
+   "status": "ready",
+   "base": "https://lorneh12.github.io/later-film/",
+   "files": {
+    "video": "output/later.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt"
+   },
+   "caption": "In my town, every time you say later, someone you love gets an hour older. ⏳\n\nThis is Nico. He said it twelve times before lunch was over. His Nana Rosa knew what every one of them cost her, and she kept asking anyway.\n\nWatch to the end. Then go find someone you've been saying later to.\n\nIf this one does well, Nico's town gets a new rule. And it's worse. So whatever you do, don't share this.\n\nOriginal animated short, made in code, with synthetic voices.",
+   "hashtags": [
+    "shortfilm",
+    "animation",
+    "grandma",
+    "family",
+    "storytime"
+   ],
+   "alt_text": "Animated short film. Flat cartoon characters in a colourful 3D town: a boy in a red hoodie, his grandmother in a blue apron, and a small tan dog. An oven timer counts each time he says later while her hair turns white. They bake bread together at sunset, and the film ends on the words Don't say later.",
+   "sources": [],
+   "repo": "LorneH12/later-film",
+   "posted": {}
+  },
+  {
+   "slug": "haboob",
+   "title": "Haboob: a monsoon night over Tempe",
+   "hook": "A wall of dust thousands of feet high rolls into Tempe at dusk. Then the storm behind it breaks open.",
+   "category": "Earth",
+   "date": "2026-12-08",
+   "duration_s": 100.0,
+   "status": "ready",
+   "base": "https://lorneh12.github.io/haboob-film/",
+   "files": {
+    "video": "video/haboob-narrated.mp4",
+    "thumbnail": "output/thumbnail.jpg",
+    "grid": "output/thumbnail-grid-3x4.jpg",
+    "caption": "output/caption.txt",
+    "srt": "output/captions.srt",
+    "figure": "index.html"
+   },
+   "caption": "A wall of dust thousands of feet high rolls into Tempe at dusk. Then the storm behind it breaks open.\n\n100 seconds over real Tempe streets: where the dust comes from, why it's dangerous, and what happens when lightning hits a power line. The recloser trips, tries again twice, locks out, and the crews bring every light back before 2 AM.\n\nTap the locked-out feeder in the interactive version to see inside the recloser.\n\nFictional grid and storm. Map data © OpenStreetMap contributors. Made in code, narrated with a synthetic voice.",
+   "hashtags": [
+    "haboob",
+    "monsoon",
+    "arizona",
+    "tempe",
+    "duststorm"
+   ],
+   "alt_text": "Animated 3D film over the real street grid of Tempe, Arizona at night. An orange wall of dust rolls across the city lights, a storm follows with lightning, feeders on a fictional power grid lock out, the customers-out counter climbs, and crews restore every light before 2 AM. Narrated, with captions.",
+   "sources": [
+    "https://www.noaa.gov/stories/haboobs-phenomena-with-unusual-name-is-no-joke",
+    "https://www.weather.gov/media/psr/Dust/2012/Iniguez_Dust_Storms_in_Arizona.pdf",
+    "https://www.cdc.gov/valley-fever/prevention/"
+   ],
+   "repo": "LorneH12/haboob-film",
+   "posted": {},
+   "aspect": "16 / 9",
+   "size": "1280 × 720",
+   "figure_label": "Interactive film",
+   "figure_note": "The live version: pick the sound, drag to look around, tap a locked-out feeder to see inside the recloser, or spread it across a wall of phones."
+  },
+  {
+   "slug": "haboob-photoreal",
+   "title": "Haboob, photoreal: a monsoon night over Tempe",
+   "hook": "The same monsoon night over Tempe, made to look like real drone footage, with an on-screen guide.",
+   "category": "Earth",
+   "date": "2026-12-10",
+   "duration_s": 100.0,
+   "status": "ready",
+   "base": "https://lorneh12.github.io/haboob-film/",
+   "files": {
+    "video": "video/haboob-photoreal.mp4",
+    "thumbnail": "output/photoreal-thumbnail.jpg",
+    "caption": "output/photoreal-caption.txt"
+   },
+   "caption": "The same monsoon night over Tempe, made to look like real drone footage, with an on-screen guide.\n\nLabels name the streets and landmarks, cards explain each change of view, and a circle marks each power line just before the lightning hits it, then turns red, amber or green as crews bring the power back before 2 AM.\n\nNot real footage: the code-made Haboob film, restyled frame by frame with an AI video model (FLUX). Fictional grid and storm. Map data © OpenStreetMap contributors. Narrated with a synthetic voice.",
+   "hashtags": [
+    "haboob",
+    "monsoon",
+    "arizona",
+    "tempe",
+    "duststorm"
+   ],
+   "alt_text": "Photoreal-looking aerial film at night over the Phoenix metro area, with on-screen labels for streets and landmarks. An orange haboob dust wall rolls across the lit city at dusk, a thunderstorm follows, and a circle outlines each power line just before lightning hits it, turning red, amber and green as crews restore power. Narration captions are shown on screen. AI-restyled from a code-rendered film; not real footage.",
+   "sources": [
+    "https://www.noaa.gov/stories/haboobs-phenomena-with-unusual-name-is-no-joke",
+    "https://www.weather.gov/media/psr/Dust/2012/Iniguez_Dust_Storms_in_Arizona.pdf",
+    "https://www.cdc.gov/valley-fever/prevention/"
+   ],
+   "repo": "LorneH12/haboob-film",
+   "posted": {},
+   "aspect": "16 / 9",
+   "size": "1280 × 720"
+  },
+  {
+   "slug": "recloser-cutaway",
+   "title": "Inside a recloser: trip, try again, lock out",
+   "hook": "What does a recloser actually do when lightning hits the line?",
+   "category": "Science",
+   "date": "2026-12-08",
+   "duration_s": 37.1,
+   "status": "ready",
+   "base": "https://lorneh12.github.io/haboob-film/",
+   "files": {
+    "video": "output/recloser.mp4",
+    "thumbnail": "output/recloser-thumbnail.jpg",
+    "caption": "output/recloser-caption.txt",
+    "figure": "recloser/index.html?seq=permanent"
+   },
+   "caption": "What does a recloser actually do when lightning hits the line?\n\nIt opens in a few hundredths of a second, waits, and tries again. If the fault was a branch or a bird and it's gone, the power stays on. If it's still there, it tries again, and then locks out until a crew finds it.\n\nA generic three-phase vacuum recloser, cut open, in slow motion. Illustrative values, made in code.",
+   "hashtags": [
+    "engineering",
+    "electricity",
+    "powergrid",
+    "howitworks",
+    "3d"
+   ],
+   "alt_text": "A 3D cutaway of a generic three-phase pole-top recloser in a pale studio, with a control console. One pole is cut open to show the vacuum interrupter contacts parting in slow motion as fault current is cleared, the recloser tries again and finally locks out; panels show the current trace, contact gap and the sequence.",
+   "sources": [
+    "https://library.e.abb.com/public/eb88819327907076c1257b1300574025/ABB%20OVR%20Reclosers%20Brochure%20Rev%20D.pdf",
+    "https://assets.new.siemens.com/siemens/assets/api/uuid:6a98c48e-6696-40a9-a08a-7b283b18a17d/ansi-mv-cmr-three-phase-flyer-en.pdf"
+   ],
+   "repo": "LorneH12/haboob-film",
+   "posted": {},
+   "aspect": "16 / 9",
+   "size": "1920 × 1080",
+   "figure_label": "Take it apart",
+   "figure_note": "The live cutaway: switch between a temporary and a permanent fault, cut a pole open, x-ray the actuators, scrub the sequence."
+  }
+ ]
 }
