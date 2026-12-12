@@ -5,6 +5,75 @@
   "hub_url": "https://lorneh12.github.io/fact-reels/",
   "reels": [
     {
+      "slug": "equipment-yard",
+      "title": "Equipment Yard: the green boxes, inside out",
+      "hook": "What's actually inside the green boxes on your street?",
+      "category": "Science",
+      "date": "2026-12-11",
+      "duration_s": 72.0,
+      "status": "ready",
+      "base": "https://lorneh12.github.io/equipment-yard/",
+      "files": {
+        "video": "video/yard-tour.mp4",
+        "thumbnail": "video/yard-tour-thumb.jpg",
+        "caption": "video/yard-tour-caption.txt",
+        "figure": "yard.html"
+      },
+      "caption": "What's actually inside the green boxes on your street?\n\nA one-minute tour of a 3D equipment yard: pad-mounted switchgear, a three-phase and a single-phase transformer, and a secondary pedestal. Open the doors, x-ray the tank, explode every part, trace the power from the feeder to the houses, and switch to night to see who has power.\n\nGeneric equipment with illustrative values, built in code. Try it yourself on your phone: the link opens the live model.",
+      "hashtags": [
+        "engineering",
+        "electricity",
+        "powergrid",
+        "howitworks",
+        "3d"
+      ],
+      "alt_text": "A guided tour of a 3D model of an underground power yard in the desert: four green boxes (switchgear, a three-phase and a single-phase pad-mount transformer, and a pedestal) linked by orange and yellow cables to a shop and three houses. Each box opens, turns to glass and explodes into labelled parts; the scene turns to night and the windows go dark when the feeder breaker opens.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pad-mounted_transformer",
+        "https://en.wikipedia.org/wiki/Distribution_transformer"
+      ],
+      "repo": "LorneH12/equipment-yard",
+      "posted": {},
+      "aspect": "16 / 9",
+      "size": "1280 × 720",
+      "figure_label": "Open the yard",
+      "figure_note": "The live 3D yard: tap a box to open it, x-ray it, explode it, drag it around, trace the power, or press Tour."
+    },
+    {
+      "slug": "google-ai-test",
+      "title": "Google's AI video tools, tested on a haboob",
+      "hook": "Can Google's new AI tools film a dust storm hitting a transformer?",
+      "category": "Tech",
+      "date": "2026-12-11",
+      "duration_s": 14.1,
+      "status": "ready",
+      "base": "https://lorneh12.github.io/google-ai-test/",
+      "files": {
+        "video": "test-cut-haboob-14s.mp4",
+        "thumbnail": "thumb.jpg",
+        "caption": "caption.txt",
+        "figure": "index.html"
+      },
+      "caption": "We gave Google's new AI video tools one job: a haboob rolling over a green pad-mount transformer in the desert.\n\nOmni (Flow) nailed it at 720p with sound in 6 seconds. Nano Banana 3 made a sharp 2K still for free. Veo 3.1 Lite drew the wrong equipment. Flow Music wrote the score.\n\nFree tier, one evening. Full results in the gallery.",
+      "hashtags": [
+        "ai",
+        "googleflow",
+        "veo",
+        "aivideo",
+        "haboob"
+      ],
+      "alt_text": "A 14-second AI-generated clip: a wall of orange dust rolls across the desert toward a green pad-mounted transformer box, with wind and music.",
+      "sources": [
+        "https://labs.google/flow/about"
+      ],
+      "repo": "LorneH12/google-ai-test",
+      "posted": {},
+      "aspect": "16 / 9",
+      "size": "1280 × 720",
+      "figure_label": "See every test",
+      "figure_note": "All six tests side by side: the still, three video models and the music, with scores and notes."
+    },
+    {
       "slug": "why-the-sky-is-blue",
       "title": "Why is the sky blue?",
       "hook": "On the Moon, the sky is black. Even at noon.",
